@@ -1,0 +1,16 @@
+@import 'imports';
+
+$border-radius: 12px;
+
+.container {
+  @extend .full-width;
+  background-color: $white;
+  border-bottom-left-radius: $border-radius;
+  border-bottom-right-radius: $border-radius;
+}
+
+.tabs-container {
+  @extend .m-top-7;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+}

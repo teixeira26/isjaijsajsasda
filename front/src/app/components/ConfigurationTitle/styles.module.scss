@@ -1,0 +1,13 @@
+@import 'imports';
+
+.container {
+  @extend .full-width;
+  padding: 10px 22px;
+  background: $aqua-haze;
+  border-radius: 6px;
+}
+
+.configuration-title {
+  @extend .large-title-no-weight, .bold;
+  color: $blumine;
+}

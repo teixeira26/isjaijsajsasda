@@ -1,0 +1,20 @@
+@import 'imports';
+
+$decoration-size: 5px;
+
+.field {
+  @extend .column, .baseline;
+  padding-right: 16px;
+  margin-bottom: 12px;
+}
+
+.label {
+  @extend .text;
+  line-height: 20px;
+}
+
+.value {
+  @extend .text-uppercase, .subtitle-no-weight, .bold, .barlow-font-family;
+  line-height: 24px;
+  color: $charade;
+}

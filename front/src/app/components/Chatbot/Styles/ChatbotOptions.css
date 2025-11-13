@@ -1,0 +1,112 @@
+/* Estilos para opciones de bienvenida */
+.welcome-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.welcome-option-button {
+  background-color: #117F8D;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 14px;
+  text-align: left;
+}
+
+.welcome-option-button:hover {
+  background-color: #0e6b77;
+}
+
+/* Estilos para opciones de expedientes */
+.records-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.records-option-button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 14px;
+  text-align: left;
+  max-width: 100%;
+  word-wrap: break-word;
+}
+
+.records-option-button:hover {
+  background-color: #45a049;
+}
+
+/* Estilos para opciones de causas pendientes */
+.pending-cases-next {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.pending-cases-option-button {
+  background-color: #FF9800;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 14px;
+  text-align: left;
+  max-width: 100%;
+  word-wrap: break-word;
+}
+
+.pending-cases-option-button:hover {
+  background-color: #e68900;
+}
+
+/* Estilos para opciones de novedades de archivos */
+.file-news-next {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.file-news-option-button {
+  background-color: #9C27B0;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 14px;
+  text-align: left;
+  max-width: 100%;
+  word-wrap: break-word;
+}
+
+.file-news-option-button:hover {
+  background-color: #8e24aa;
+}
+
+/* Estilos responsivos */
+@media (max-width: 480px) {
+  .welcome-option-button,
+  .records-option-button,
+  .pending-cases-option-button,
+  .file-news-option-button {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+} 

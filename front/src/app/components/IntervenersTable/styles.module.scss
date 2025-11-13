@@ -1,0 +1,23 @@
+@import "imports";
+
+$general-width: 266px;
+
+.container {
+  @extend .full-width;
+}
+
+.search-bar-container {
+  @extend .full-width, .row, .start, .m-bottom-6, .m-top-7;
+}
+
+.interveners-row {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) 80px;
+}
+
+.prosecutors-row {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.table-body {
+  min-height: 230px;
+}

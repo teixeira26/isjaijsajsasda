@@ -1,0 +1,38 @@
+@import 'imports';
+
+.container {
+	@extend .column, .middle, .center, .full-height, .full-width;
+}
+
+.picture {
+  @extend .p-bottom-4;
+  height: 80px;
+}
+
+.loading {
+  @extend .p-bottom-4;
+	width: auto;
+	height: auto;
+	margin: 0;
+}
+
+.title-text {
+	@extend .title-2-no-weight, .bold, .barlow-font-family;
+	color: $charade;
+	padding-bottom: 2px;
+}
+
+.subtitle-text {
+	@extend .regular-text;
+	color: $charade;
+}
+
+.link-text {
+  @extend .regular-text-no-weight, .bold;
+  margin-top: 16px;
+  color: $blue-chill;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}

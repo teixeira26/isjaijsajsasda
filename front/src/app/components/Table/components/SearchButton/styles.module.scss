@@ -1,0 +1,6 @@
+@import "imports";
+
+.search-button {
+  @extend .primary-button, .m-right-5;
+  width: 150px;
+}

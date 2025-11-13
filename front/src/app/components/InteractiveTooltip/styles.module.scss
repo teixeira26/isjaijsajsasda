@@ -1,0 +1,61 @@
+@import 'imports';
+
+$border-radius: 6px;
+$icon-size: 30px;
+$close-icon-size: 20px;
+
+$box-shadow: 4px 4px 22px rgb($black, 25%);
+
+.container {
+  @extend .row, .middle, .p-left-2, .p-right-2;
+  position: absolute;
+  content: "";
+  z-index: 2;
+
+  width: 300px;
+  height: 65px;
+  background-color: $white;
+  border-radius: $border-radius;
+  border: 1px solid $red-error;
+  box-shadow: $box-shadow;
+}
+
+.icon {
+  @extend .m-left-1;
+  width: $icon-size;
+  height: $icon-size;
+}
+
+.error-icon {
+  @extend .icon, .m-right-3;
+}
+
+.close-icon {
+  @extend .m-top-1;
+  cursor: pointer;
+  width: $close-icon-size;
+  height: $close-icon-size;
+  align-self: flex-start;
+}
+
+.message {
+  @extend .small-text-no-weight, .p-left-2, .p-right-2;
+}
+
+.decoration {
+  position: relative;
+
+  &::after {
+    position: absolute;
+    content: '';
+    z-index: 2;
+    top: 16.6px;
+    right: 12px;
+    width: 30px;
+    height: 30px;
+    background-color: $white;
+    border-bottom: 1px solid $red-error;
+    border-left: 1px solid $red-error;
+    transform: rotate(-45deg);
+  }
+}

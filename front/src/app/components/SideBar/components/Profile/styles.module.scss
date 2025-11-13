@@ -1,0 +1,21 @@
+@import "imports";
+
+.profile-container {
+  @extend .row, .middle;
+}
+
+.personal-information {
+  @extend .column;
+  margin-left: 14px;
+  height: 40px;
+}
+
+.name {
+  @extend .subtitle-no-weight, .bold;
+  color: $tuna;
+}
+
+.email {
+  @extend .small-text;
+  color: $gray;
+}

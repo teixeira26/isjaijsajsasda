@@ -1,0 +1,11 @@
+.file-link {
+  color: #007bff;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.file-link:hover {
+  color: #0056b3;
+} 

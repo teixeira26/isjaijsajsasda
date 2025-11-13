@@ -1,0 +1,7 @@
+@import 'imports';
+
+.container {
+	@extend .full-height, .column, .start;
+	background-color: $athens-gray;
+	height: 100vh;
+}

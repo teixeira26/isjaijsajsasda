@@ -1,0 +1,11 @@
+@import 'imports';
+
+.container {
+  @extend .full-width, .column;
+  position: relative;
+}
+
+.inner-container {
+  @extend .full-width;
+  padding: 40px
+}

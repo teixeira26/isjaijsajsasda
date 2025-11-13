@@ -1,0 +1,29 @@
+@import "imports";
+
+.badge-container {
+    @extend .row, .wrap;
+}
+
+.badge {
+    @extend .row, .middle;
+    max-width: 100%;
+    width: auto;
+    margin: 5px;
+    padding: 6px 12px;
+    background-color: rgba($aqua-green, .3);
+    border-radius: 12px;
+    > div {
+        @extend .ellipsis;
+        margin: 0 10px;
+    }
+}
+
+.icon-size {
+    width: 15px;
+    height: 15px;
+}
+
+.close-icon {
+    @extend .icon-size;
+    cursor: pointer;
+}

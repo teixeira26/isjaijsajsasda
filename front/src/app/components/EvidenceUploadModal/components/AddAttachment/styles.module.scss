@@ -1,0 +1,13 @@
+@import 'imports';
+
+.container {
+  @extend .full-width;
+}
+
+.radio-group {
+  @extend .row, .space-between, .m-bottom-12;
+}
+
+.upload-file {
+  width: 400px;
+}

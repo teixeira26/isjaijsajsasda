@@ -1,0 +1,75 @@
+@import 'imports';
+
+$decoration-size: 20px;
+$active-color: $java;
+$completed-color: $blue-chill;
+$decoration-border: 2px solid $white;
+
+.container {
+  width: 190px;
+  margin: 0 1px;
+}
+
+.divider {
+  @extend .full-width, .m-bottom-1;
+  height: 5px;
+  border-radius: 100px;
+  background: $ghost;
+}
+
+.divider-active {
+  background: $active-color;
+}
+
+.divider-completed {
+  background: $completed-color;
+}
+
+.inner-container {
+  @extend .row, .middle;
+}
+
+.decoration {
+  width: $decoration-size;
+  height: $decoration-size;
+  border-radius: 50%;
+  border: 2.5px solid $gray;
+}
+
+.decoration-active {
+  border-width: 6px;
+  border-color: $active-color;
+}
+
+.decoration-completed {
+  border: none;
+  background: $completed-color;
+  position: relative;
+
+  &::after {
+    @extend .half-width;
+    position: absolute;
+    content: '';
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -65%) rotate(-45deg);
+
+    height: 20%;
+    border-left: $decoration-border;
+    border-bottom: $decoration-border;
+  }
+}
+
+.label {
+  @extend .large-text-no-weight, .m-left-1;
+  color: $comet
+}
+
+.label-active {
+  @extend .bold;
+  color: $oxford-blue;
+}
+
+.label-completed {
+  color: $blue-chill;
+}

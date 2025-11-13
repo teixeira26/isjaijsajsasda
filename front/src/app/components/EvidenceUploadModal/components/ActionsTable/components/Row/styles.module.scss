@@ -1,0 +1,10 @@
+@import 'imports';
+
+.description {
+  @extend .row, .start,
+  .text-uppercase, .large-text-no-weight;
+}
+
+.description-label {
+  @include max-lines(2);
+}

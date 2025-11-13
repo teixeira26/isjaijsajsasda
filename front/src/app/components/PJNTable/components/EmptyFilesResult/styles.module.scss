@@ -1,0 +1,46 @@
+@import 'imports';
+
+$double-file-size: 100px;
+$common-margin: 12px;
+
+.container {
+  @extend .row, .middle, .center;
+}
+
+.file-search-icon {
+  width: 90px;
+  height: 97px;
+  margin-right: $common-margin;
+}
+
+.double-file-icon {
+  height: $double-file-size;
+  width: $double-file-size;
+  margin-right: $common-margin;
+}
+
+.text-container {
+  @extend .column;
+}
+
+.title-text {
+  @extend .medium-text-no-weight, .barlow-font-family, .bold;
+  margin-bottom: $common-margin;
+}
+
+.subtitle-text {
+  @extend .bold, .text-no-weight;
+  line-height: 20px;
+}
+
+.not-found-title-text {
+  color: $charade;
+}
+
+.not-found-subtitle-text {
+  color: $mini-shaft;
+}
+
+.empty-state-text {
+  color: $gray;
+}

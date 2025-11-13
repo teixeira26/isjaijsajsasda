@@ -1,0 +1,54 @@
+@import 'imports';
+
+$border-radius: 12px;
+$icon-size: 24px;
+
+.container {
+  @extend .row, .space-between, .middle, .m-bottom-3, .p-right-2;
+  width: 150px;
+  height: 50px;
+  background-color: $black-squeeze;
+  border-radius: $border-radius;
+  flex-shrink: 0;
+}
+
+.inner-container {
+  @extend .full-height, .row, .space-around, .middle, .p-left-4, .p-right-4;
+  position: relative;
+  width: 100px;
+  border-radius: $border-radius;
+  background-color: $java;
+}
+
+.icon-button {
+  @extend .clickeable-icon;
+}
+
+.icon {
+  width: $icon-size;
+  height: $icon-size;
+  cursor: pointer;
+}
+
+.arrow {
+  @extend .icon, .m-left-2;
+  path {
+    fill: $white;
+    stroke: $white;
+  }
+}
+
+.check-box {
+  border-color: $white;
+
+  &::after {
+    border-color: $white;
+  }
+}
+
+.options-list-container {
+  position: absolute;
+  content: '';
+  left: 0px;
+  bottom: -95px;
+}

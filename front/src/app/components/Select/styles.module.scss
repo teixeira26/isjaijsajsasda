@@ -1,0 +1,63 @@
+@import "imports";
+
+$icon-size: 32px;
+$border-bottom: 0;
+
+.select-container {
+  @extend .input-container-without-hover, .full-width, .row, .space-between;
+  appearance: none;
+  position: relative;
+  outline: 1px solid $ubuntu-primary;
+  border: none;
+}
+
+.no-border-bottom {
+  border-bottom-left-radius: $border-bottom;
+  border-bottom-right-radius: $border-bottom;
+}
+
+.default-select-height {
+  height: 46px;
+}
+
+.select-container:focus {
+  @extend .input-container-without-hover;
+}
+
+.clock {
+  @extend .m-right-2;
+}
+
+.disabled {
+  background-color: $gray-default;
+  opacity: 0.5;
+  cursor: default !important;
+}
+
+.arrow {
+  cursor: pointer;
+  width: $icon-size;
+  height: $icon-size;
+  path {
+    fill: $ubuntu-black;
+  }
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+
+.input-label {
+  @extend .p-left-1, .p-right-1, .large-text-no-weight;
+  position: absolute;
+  content: "";
+  overflow: hidden;
+  top: -14px;
+  left: 7px;
+  background-color: $white;
+  color: $ubuntu-black;
+}
+
+.error-label {
+  color: $red-error !important;
+}

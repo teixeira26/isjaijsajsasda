@@ -1,0 +1,34 @@
+# Dockerfile alternativo SIN navegadores para testing
+FROM python:3.11-slim
+
+# Variables de entorno
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONPATH=/app
+ENV PIP_DISABLE_PIP_VERSION_CHECK=1
+ENV PIP_NO_CACHE_DIR=1
+
+# Crear directorio de trabajo
+WORKDIR /app
+
+# Copiar requirements.txt e instalar dependencias Python (sin playwright)
+COPY requirements.txt .
+RUN grep -v "playwright" requirements.txt > requirements_nobrowser.txt
+RUN python -m pip install --quiet --no-warn-script-location -r requirements_nobrowser.txt
+
+# Copiar el código de la aplicación
+COPY . .
+
+# Crear directorios necesarios
+RUN mkdir -p /app/logs /app/data
+
+# Exponer el puerto de la API
+EXPOSE 8081
+
+# Crear un usuario no-root para ejecutar la aplicación
+RUN useradd --create-home --shell /bin/bash appuser && \
+    chown -R appuser:appuser /app
+USER appuser
+
+# Comando por defecto para ejecutar la API
+CMD ["python", "api_server.py"] 

@@ -1,0 +1,36 @@
+@import "imports";
+
+.container {
+  @extend .full-width, .column, .full-height;
+}
+
+.table-container {
+  @extend .full-height;
+}
+
+.title {
+  @extend .bold, .text-decoration;
+  margin-bottom: 24px;
+  font-size: 24px;
+  line-height: 24px;
+
+  &::after {
+    bottom: -4px;
+  }
+}
+
+.table-row {
+  grid-template-columns: 48px 56px 160px 170px 224px 213px 120px 140px 96px;
+}
+
+.basic-table-container {
+  @extend .full-height;
+}
+
+.header {
+  @extend .row, .start;
+}
+
+.table-header-class-name {
+  margin-bottom: 48px;
+}

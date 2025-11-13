@@ -1,0 +1,16 @@
+@import 'imports';
+
+$preview-size: 200px;
+
+.container {
+  @extend .full-height, .full-width, .column, .center;
+}
+
+.preview {
+  @extend .m-top-2;
+  overflow: hidden;
+  border: 3px solid $ubuntu-primary;
+  width: $preview-size;
+  height: $preview-size;
+  border-radius: $preview-size;
+}

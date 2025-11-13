@@ -1,0 +1,25 @@
+@import 'imports';
+
+.container {
+  @extend .full-width, .column, .start;
+  margin: 50px;
+  margin-top: 75px;
+}
+
+.screen-title {
+  @extend .larger-title, .bold, .text-decoration, .m-bottom-7, .barlow-font-family;
+
+  &::after {
+    bottom: -4px;
+  }
+}
+
+.inner-container {
+  @extend .full-width;
+  padding-right: 300px;
+}
+
+.divider {
+  @extend .full-width, .m-bottom-10;
+  border-bottom: 1px solid $ghost;
+}

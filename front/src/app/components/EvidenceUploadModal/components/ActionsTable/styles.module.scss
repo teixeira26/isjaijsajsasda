@@ -1,0 +1,27 @@
+@import 'imports';
+
+.container { 
+  min-width: 100%;
+}
+
+.table-body {
+  min-height: 270px;
+}
+
+.table-row {
+  height: 60px;
+  grid-template-columns: 60px minmax(200px, 1fr) 220px 220px 70px;
+}
+
+.presentation-date-label {
+  width: 130px;
+}
+
+.load-date-label {
+  width: 115px;
+}
+
+.date-picker-container {
+  background-color: $white;
+  border-radius: 8px;
+}

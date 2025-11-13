@@ -1,0 +1,60 @@
+{
+  "name": "@Zerf-dev/utils",
+  "version": "1.2.11",
+  "description": "Zerf's utility functions",
+  "main": "./dist/index.js",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "npx babel src --out-dir dist",
+    "test": "jest",
+    "test-coverage": "jest --coverage",
+    "lint": "eslint \"**/src/**/*.js\" \"**/src/*.js\" ",
+    "lint-fix": "eslint \"**/src/**/*.js\" \"**/src/*.js\" --fix",
+    "generate-docs": "jsdoc --configure jsdoc.json --verbose --readme ./README.md",
+    "docs": "npm run generate-docs && open docs/index.html",
+    "docs-windows": "npm run generate-docs && docs/index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zerf-dev/utils.git"
+  },
+  "publishConfig": {
+    "@Zerf-dev:registry": "https://npm.pkg.github.com/"
+  },
+  "keywords": ["zerf", "utils"],
+  "author": "Zerf",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Zerf-dev/utils/issues"
+  },
+  "homepage": "https://github.com/Zerf-dev/utils#readme",
+  "devDependencies": {
+    "@babel/cli": "^7.17.6",
+    "@babel/core": "^7.17.8",
+    "@babel/node": "^7.12.10",
+    "@babel/plugin-proposal-optional-chaining": "^7.16.7",
+    "@babel/preset-env": "^7.16.11",
+    "babel-eslint": "^10.1.0",
+    "eslint": "^6.8.0",
+    "eslint-plugin-babel": "^5.3.1",
+    "eslint-plugin-import": "^2.19.1",
+    "eslint-plugin-prettier": "^3.4.0",
+    "husky": "^7.0.4",
+    "jest": "^25.4.0",
+    "jsdoc": "^3.6.10",
+    "lint-staged": "^11.0.0",
+    "prettier": "^2.6.0"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx}": "eslint --cache --fix"
+  },
+  "dependencies": {
+    "clean-jsdoc-theme": "^3.3.4"
+  }
+}

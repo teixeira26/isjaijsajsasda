@@ -1,0 +1,10 @@
+@import "imports";
+
+.group-container {
+  @extend .m-bottom-5;
+}
+
+.group-name {
+  @extend .title, .m-bottom-2;
+  color: $ubuntu-primary;
+}

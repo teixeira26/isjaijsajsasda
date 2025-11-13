@@ -1,0 +1,54 @@
+/* eslint-disable id-length */
+import { SECONDS } from './time.js';
+
+export const SUBSCRIPTION_PLANS = {
+  BASIC: 'basic',
+  STANDARD: 'standard',
+  PREMIUM: 'premium'
+};
+
+export const SUBSCRIPTION_PLANS_PERIOD = {
+  ANNUAL: 'annual',
+  MONTHLY: 'monthly'
+};
+
+export const SUBSCRIPTION_PLANS_IDS = {
+  [SUBSCRIPTION_PLANS_PERIOD.ANNUAL]: {
+    [SUBSCRIPTION_PLANS.BASIC]: process.env.MP_ANNUAL_BASIC_SUBSCRIPTION_PLAN_ID,
+    [SUBSCRIPTION_PLANS.STANDARD]: process.env.MP_ANNUAL_STANDARD_SUBSCRIPTION_PLAN_ID,
+    [SUBSCRIPTION_PLANS.PREMIUM]: process.env.MP_ANNUAL_PREMIUM_SUBSCRIPTION_PLAN_ID
+  },
+  [SUBSCRIPTION_PLANS_PERIOD.MONTHLY]: {
+    [SUBSCRIPTION_PLANS.BASIC]: process.env.MP_MONTHLY_BASIC_SUBSCRIPTION_PLAN_ID,
+    [SUBSCRIPTION_PLANS.STANDARD]: process.env.MP_MONTHLY_STANDARD_SUBSCRIPTION_PLAN_ID,
+    [SUBSCRIPTION_PLANS.PREMIUM]: process.env.MP_MONTHLY_PREMIUM_SUBSCRIPTION_PLAN_ID
+  }
+};
+
+export const SUBSCRIPTION_STATES = {
+  FREE_TRIAL: 'freeTrial',
+  PENDING: 'pending',
+  AUTHORIZED: 'authorized',
+  CANCELLED: 'cancelled',
+  PAUSED: 'paused'
+};
+
+export const MP_WEBHOOK_TYPES = {
+  PAYMENT: 'payment',
+  SUBSCRIPTION_PREAPPROVAL: 'subscription_preapproval',
+  SUBSCRIPTION_AUTHORIZED_PAYMENT: 'subscription_authorized_payment'
+};
+
+export const PLAN_MAX_IMPORTS = {
+  [SUBSCRIPTION_PLANS.BASIC]: 100,
+  [SUBSCRIPTION_PLANS.STANDARD]: 250,
+  [SUBSCRIPTION_PLANS.PREMIUM]: 500
+};
+
+export const SUBSCRIPTIONS_UPDATE_LIMIT = 10;
+
+export const SUBSCRIPTIONS_UPDATE_INTERVAL = 2 * SECONDS;
+
+export const CANCEL_REASON_TYPES = {
+  CHANGE_PLAN: 'changePlan'
+};

@@ -1,0 +1,25 @@
+@import 'imports';
+
+.modal-container {
+  max-width: 600px;
+  border-top: 5px solid $blue-chill;
+}
+
+.container {
+  @extend .full-width;
+  padding: 0 30px 38px 30px;
+}
+
+.modal-title {
+  @extend .large-title-no-weight, .bold, .text-uppercase;
+  margin: 15px auto 0 auto;
+}
+
+.button-size {
+  width: 178px;
+  height: 36px;
+}
+
+.buttons-container {
+  @extend .row, .space-between;
+}

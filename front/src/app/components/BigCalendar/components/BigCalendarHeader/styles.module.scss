@@ -1,0 +1,13 @@
+@import 'imports';
+
+.date {
+  @extend .medium;
+}
+
+.today {
+  color: $white;
+}
+
+.date-number {
+  @extend .title;
+}

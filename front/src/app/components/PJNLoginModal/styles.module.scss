@@ -1,0 +1,71 @@
+@import 'imports';
+$screen-width: 330px;
+$button-size: 178px;
+$font-size: 17px;
+$animation-size: 170px;
+
+.container {
+  @extend .column, .center, .middle;
+}
+
+.content-container {
+  @extend .full-width, .full-height, .column, .center, .space-around;
+  position: relative;
+  height: 360px;
+}
+
+.icon {
+  position: absolute;
+  top: -50px
+}
+
+.icon-loading {
+  @extend .icon;
+  top: -45px;
+  background: $aqua;
+  border: 8px solid $white;
+  border-radius: 50%;
+}
+
+.animation { 
+  height: $animation-size;
+  width: $animation-size;
+}
+
+
+.logo-form {
+  @extend .m-top-6, .m-bottom-5;
+  width: 170px;
+}
+
+.input-container {
+  @extend .m-bottom-2;
+}
+
+.form {
+  @extend .column, .center, .middle;
+}
+
+.form-container {
+  @extend .column, .center, .middle;
+  width: 326px;
+}
+
+.username-container {
+  @extend .default-container, .m-bottom-4;
+}
+
+.inside-password-button {
+  @extend .row, .center, .middle;
+  position: absolute;
+  inset: 0 0 0 auto;
+  padding: 0 16px;
+}
+
+.password-container {
+  @extend .default-container, .m-bottom-0;
+}
+
+.hidden {
+  display: none;
+}

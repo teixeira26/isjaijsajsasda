@@ -1,0 +1,5 @@
+export const CHECKOUT_STATES = {
+  LOADING: 'LOADING',
+  SUCCESS: 'SUCCESS',
+  FAILED: 'FAILED'
+};

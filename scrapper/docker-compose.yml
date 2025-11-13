@@ -1,0 +1,48 @@
+version: '3.8'
+
+services:
+  ubuntu-law-api:
+    build: .
+    container_name: ubuntu-law-api
+    ports:
+      - "8081:8081"
+      - "5900:5900"  # Puerto VNC para ver el navegador
+    environment:
+      - PORT=8081
+      - PYTHONUNBUFFERED=1
+      - TZ=America/Argentina/Buenos_Aires
+      - UV_THREADPOOL_SIZE=4
+      - NODE_OPTIONS=--max-old-space-size=256
+      - PYMONGO_MAX_POOL_SIZE=5
+      - PYMONGO_MIN_POOL_SIZE=1
+      # PLAYWRIGHT_HEADLESS se lee del .env
+      # Xvfb y VNC config (permite headless=false y visualización)
+      - DISPLAY=:99
+      - DISPLAY_NUM=99
+      - ENABLE_VNC=true  # Activar para ver el navegador via VNC
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+    shm_size: "2gb"                    # Incrementado para Xvfb + navegador
+    restart: unless-stopped
+    security_opt:
+      - seccomp:unconfined
+    cap_add:
+      - SYS_ADMIN                      # Necesario para Xvfb y navegador
+    ulimits:
+      nproc: 512                       # Incrementado para Xvfb
+      nofile:
+        soft: 512
+        hard: 1024
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request,sys; sys.exit(0) if urllib.request.urlopen('http://localhost:8081/health', timeout=5).getcode()<500 else sys.exit(1)\""]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+volumes:
+  logs:
+  data:

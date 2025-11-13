@@ -1,0 +1,39 @@
+[
+  {
+    "locale": "es",
+    "countries": {
+      "AR": "Argentina",
+      "AT": "Austria",
+      "AU": "Australia",
+      "BD": "Bangladesh",
+      "BE": "Bélgica",
+      "BO": "Bolivia",
+      "BR": "Brasil",
+      "CA": "Canadá",
+      "CL": "Chile",
+      "CN": "China",
+      "CR": "Costa Rica",
+      "CU": "Cuba",
+      "DE": "Alemania",
+      "DK": "Dinamarca",
+      "ES": "España",
+      "ET": "Etiopía",
+      "GB": "Reino Unido",
+      "ID": "Indonesia",
+      "IN": "India",
+      "JO": "Jordania",
+      "JP": "Japón",
+      "KH": "Camboya",
+      "MX": "México",
+      "NG": "Nigeria",
+      "NL": "Países Bajos",
+      "NZ": "Nueva Zelanda",
+      "PE": "Perú",
+      "PH": "Filipinas",
+      "PK": "Pakistán",
+      "TR": "Turquía",
+      "US": "Estados Unidos",
+      "VN": "Vietnam"
+    }
+  }
+]

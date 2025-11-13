@@ -1,0 +1,35 @@
+/* eslint-disable id-length */
+import i18next from 'i18next';
+
+import { ACTIONS_NOTIFICATIONS_OPTIONS_IDS } from '#constants/SelectOptions/ActionsNotifications';
+
+const I18N_RESOURCE = 'ActionNotificationsOptions';
+
+export const NOTIFICATIONS_OPTIONS = [
+  {
+    id: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.WRITED,
+    label: i18next.t(`${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.WRITED}.label`),
+    value: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.WRITED,
+    tooltipMessage: i18next.t(`${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.WRITED}.tooltipMessage`)
+  },
+  {
+    id: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OFFICE,
+    label: i18next.t(`${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OFFICE}.profileLabel`),
+    value: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OFFICE,
+    tooltipMessage: i18next.t(`${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OFFICE}.tooltipMessage`)
+  },
+  {
+    id: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.CHANGE_STATE,
+    label: i18next.t(`${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.CHANGE_STATE}.profileLabel`),
+    value: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.CHANGE_STATE,
+    tooltipMessage: i18next.t(
+      `${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.CHANGE_STATE}.tooltipMessage`
+    )
+  },
+  {
+    id: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OTHERS,
+    label: i18next.t(`${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OTHERS}.label`),
+    value: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OTHERS,
+    tooltipMessage: i18next.t(`${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OTHERS}.tooltipMessage`)
+  }
+];

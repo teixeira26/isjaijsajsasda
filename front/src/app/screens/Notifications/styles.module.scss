@@ -1,0 +1,31 @@
+@import 'imports';
+
+.container {
+  @extend .full-width;
+  background-color: $porcelain;
+  padding-top: 36px;
+}
+
+.inner-container {
+  margin: 36px 50px;
+}
+
+.page-title {
+  @extend .larger-title, 
+  .bold, 
+  .text-uppercase, 
+  .text-decoration, 
+  .m-bottom-12;
+}
+
+.tabs-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.content-container {
+  @extend .full-width;
+  min-width: 910px;
+  padding: 23px 30px 20px 30px;
+  background-color: $white;
+}

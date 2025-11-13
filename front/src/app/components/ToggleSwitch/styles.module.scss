@@ -1,0 +1,49 @@
+@import 'imports';
+$slider-width: 20px;
+$border-radius: 34px;
+$border-width: 4px;
+
+.container {
+  display: inline-block;
+  position: relative;
+  width: calc($slider-width * 2 + $border-width * 2);
+  height: calc($slider-width + $border-width * 2);
+}
+
+.checkbox {
+  display: none;
+}
+
+.slider {
+  @extend .full-height;
+  position: absolute;
+  cursor: pointer;
+
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  background-color: $gray;
+  border-radius: 34px;
+
+  &::before {
+    position: absolute;
+    content: '';
+    width: $slider-width;
+    aspect-ratio: 1 / 1;
+    top: $border-width;
+    left: $border-width;
+    background-color: $white;
+    transition: 0.4s;
+    border-radius: 50%;
+  }
+}
+
+input:checked + .slider {
+  background-color: $blue-chill;
+}
+
+input:checked + .slider:before {
+  transform: translateX(100%);
+}

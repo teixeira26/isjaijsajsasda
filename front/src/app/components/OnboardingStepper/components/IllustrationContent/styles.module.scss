@@ -1,0 +1,66 @@
+@import 'imports';
+
+.container {
+  @extend .full-width, .full-height, .column, .center, .space-between;
+  position: relative;
+  background: $ubuntu-background;
+}
+
+.step-logo {
+  @extend .m-top-20;
+  min-height: 95px;
+}
+
+.step-info {
+  @extend .light, .text-center, .m-top-10;
+  max-width: 400px;
+  font-size: 22px;
+  line-height: 26px;
+  margin-bottom: 50%;
+  justify-self: flex-end;
+
+  @include xxl {
+    font-size: 20px;
+  }
+}
+
+.name {
+  @extend .bold;
+  display: inline;
+  font-size: 26px;
+}
+
+.previous-step-container {
+  @extend .row, .middle, .m-bottom-7;
+  min-height: 25px;
+  cursor: pointer;
+}
+
+.previous-step {
+  @extend .title-2-no-weight, .regular;
+}
+
+.arrow {
+  @extend .m-right-2;
+  transform: rotate(180deg);
+
+  path {
+    fill: $white;
+  }
+}
+
+.leaf {
+  @extend .full-width;
+  position: absolute;
+  opacity: 0.7;
+}
+
+.leaf-1 {
+  @extend .leaf;
+  transform: translate(143px, 237px) rotate(182deg) scale(2.1);
+}
+
+.leaf-2 {
+  @extend .leaf;
+  transform: translate(-272px, 708px) rotate(211deg) scale(0.9);
+}

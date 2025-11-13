@@ -1,0 +1,18 @@
+export function isString(value: any): boolean;
+export function snakeToCamelCase(string: string): string;
+export function camelToSnakeCase(string: string): string;
+export function takeNCharacters(n: number): Function;
+export function dropNCharacters(n: number): Function;
+export function concatenate(...strings: string[]): string;
+export function isBlank(string: string): boolean;
+export function removeNumbers(string: string): string;
+export function onlyNumbers(string: string): string;
+export function replaceSpacesWithDashes(string: string): string;
+export function capitalize(string: string): string;
+export function decapitalize(string: string): string;
+export function getFirstWordFrom(string: string): string;
+export function reverse(string: string): string;
+export function repeat(n: number): Function;
+export function takeSubstringUntil(character: string, string: string): string;
+export function hyphensToCamelCase(str: string): string;
+export function stringsEquals(str1: string, str2: string): boolean;

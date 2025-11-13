@@ -1,0 +1,28 @@
+@import "imports";
+
+$input-height: 36px;
+
+.container {
+  @extend .m-right-5, .m-bottom-0;
+  width: 500px;
+  height: $input-height;
+  background-color: $white;
+  border-radius: 6px;
+}
+
+.input-container {
+  @extend .reverse, .m-top-0;
+  height: $input-height;
+  padding: 8px 12px;
+  border: 1px solid $gray;
+  border-radius: 6px;
+}
+
+.input {
+  @extend .m-left-2;
+
+  &::placeholder {
+    color: $gray;
+    opacity: 1;
+  }
+}

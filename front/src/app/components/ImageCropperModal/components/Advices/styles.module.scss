@@ -1,0 +1,46 @@
+@import 'imports';
+
+$advice-icon-size: 24px;
+
+.disclaimer-container {
+  @extend .full-width, .full-height, .column;
+
+  padding: 10px;
+
+  @include lg {
+    height: fit-content;
+  }
+}
+
+.advice-title {
+  @extend .full-width, .title-2-no-weight, .medium, .text-center;
+}
+
+.advices-container {
+  @extend .full-width, .full-height;
+
+  padding: 30px 40px 20px;
+
+  @include lg {
+    height: fit-content;
+  }
+}
+
+.advice {
+  @extend .row, .m-bottom-5;
+}
+
+.icon-container {
+  @extend .m-right-4, .center-child;
+  width: $advice-icon-size;
+}
+
+.icon {
+  width: $advice-icon-size;
+  height: $advice-icon-size;
+}
+
+.icon path {
+  fill: $ubuntu-primary;
+  fill-opacity: 1;
+}

@@ -1,0 +1,66 @@
+@import 'imports';
+
+.content-container {
+  @extend .top;
+
+  margin-left: auto;
+  @include lg {
+    margin-left: 0;
+    padding: 20px 10px;
+  }
+}
+
+.illustration {
+  position: fixed;
+  @include lg {
+    display: none;
+  }
+}
+
+.loading {
+  @extend .p-top-20;
+}
+
+.add-education {
+  @extend .m-top-3, .m-bottom-4;
+}
+
+.education-fields-container {
+  margin-top: 0;
+}
+
+.label {
+  @extend .title, .m-bottom-4;
+  color: $trout;
+}
+
+.label-container {
+  @extend .full-width, .row, .middle;
+}
+
+.stepper {
+  @extend .p-left-17, .p-right-17, .row, .bottom, .space-between;
+  height: 65px;
+  box-shadow: 0px 20px 25px -5px rgba(0, 0, 0, 0.1), 0px 10px 10px -5px rgba(0, 0, 0, 0.04);
+  @include lg {
+    padding: 0 30px;
+  }
+  @include sm {
+    padding: 0 10px;
+  }
+}
+
+.description-placeholder {
+  white-space: normal;
+}
+
+.warning-body {
+  @extend .large-title-no-weight;
+  padding: 70px;
+  text-align: center;
+
+  @include sm {
+    padding: 40px;
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,21 @@
+@import 'imports';
+
+.variant-container {
+    @extend .row, .center, .middle;
+    border: 1px solid $ghost;
+    border-radius: 8px;
+    padding: 4px;
+    gap: 4px;
+}
+
+.variant-button {
+    @extend .bold, .text-center, .subtitle-no-weight;
+    width: 100px;
+    padding: 2px;
+    color: $charade;
+
+    &.selected {
+        background-color: $turquoise-blue;
+        border-radius: 8px;
+    }
+}

@@ -1,0 +1,53 @@
+@import 'imports';
+
+.container {
+    @extend .column, .middle, .center;
+    width: 40%;
+    max-width: 750px;
+    border: none;
+    border-top: solid 7px $blue-chill;
+    padding-bottom: 48px
+}
+
+.fields-container {
+    @extend .column, .start, .scrollbar;
+    width: 90%;
+    padding: 16px;
+    max-height: 70vh;
+    overflow-y: scroll;
+
+    > * {
+        @extend .m-bottom-6;
+    }
+}
+
+.field-container {
+    @extend .full-width, .m-bottom-4;
+}
+
+.modal-title {
+    @extend .bold;
+    margin-bottom: 48px;
+    font-size: 24px;
+    line-height: 24px;
+}
+
+.field-title {
+    @extend .bold,
+    .title-2-no-weight;
+    margin-bottom: 8px;
+}
+
+.field-text {
+    @extend .regular,
+    .title-2-no-weight;
+    overflow-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+.section-title {
+    @extend .modal-title, 
+    .text-uppercase;
+    margin-bottom: 24px;
+    color: $blumine;
+}

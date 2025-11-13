@@ -1,0 +1,32 @@
+{
+  "source": {
+    "include": ["./src", "README.md"],
+    "includePattern": ".+\\.js(doc|x)?$",
+    "excludePattern": "node_modules/|docs"
+  },
+  "templates": {
+    "cleverLinks": true,
+    "monospaceLinks": true,
+    "default": {
+      "outputSourceFiles": false,
+      "outputSourcePath": false
+    }
+  },
+  "opts": {
+    "readme": "./README.md",
+    "template": "./node_modules/clean-jsdoc-theme",
+    "recurse": true,
+    "verbose": true,
+    "destination": "./docs/",
+    "theme_opts": {
+      "theme": "dark",
+      "static_dir": ["./static"],
+      "include_css": ["./static/styles.css"],
+      "favicon": "./static/favicon.png",
+      "title": "<img src='./static/zerf.png' class='logo' />",
+      "overlay_scrollbar": {
+        "option": {}
+      }
+    }
+  }
+}

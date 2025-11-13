@@ -1,0 +1,18 @@
+@import 'imports';
+
+.container {
+  @extend .column, .start;
+  gap: 4px;
+}
+
+.title-text {
+  @extend .subtitle-no-weight, .bold, .barlow-font-family;
+  color: $charade;
+  height: 24px;
+}
+
+.subtitle-text {
+  @extend .regular-text;
+  color: $charade;
+  height: 20px;
+}

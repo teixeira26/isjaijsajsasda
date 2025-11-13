@@ -1,0 +1,17 @@
+@import 'imports';
+
+.empty-container {
+  @extend .column, .center, .middle, .full-height;
+
+  padding: 48px 0;
+  border: 2px solid $ghost;
+  border-radius: 12px;
+}
+
+.error-title {
+  @extend .bold;
+}
+
+.error-sub-title {
+  margin-top: 8px;
+}

@@ -1,0 +1,9 @@
+@import './variables/colors';
+
+@mixin event-type-icon($background-color) {
+  display: inline-block;
+  width: 20px;
+  aspect-ratio: 1 / 1;
+  border-radius: 6px;
+  background-color: $background-color;
+}

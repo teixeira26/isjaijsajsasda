@@ -1,0 +1,45 @@
+/* eslint-disable id-length */
+import i18next from 'i18next';
+
+const I18N_RESOURCE = 'ActionNotificationsOptions';
+
+// eslint-disable-next-line id-length
+export const ACTIONS_NOTIFICATIONS_OPTIONS_IDS = {
+  WRITED: 'writed',
+  OFFICE: 'office',
+  CHANGE_STATE: 'changeState',
+  OTHERS: 'others'
+};
+
+export const ACTIONS_NOTIFICATIONS_OPTIONS = [
+  {
+    id: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.WRITED,
+    label: i18next.t(`${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.WRITED}.label`),
+    value: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.WRITED,
+    tooltipMessage: i18next.t(`${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.WRITED}.tooltipMessage`)
+  },
+  {
+    id: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OFFICE,
+    label: i18next.t(`${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OFFICE}.label`),
+    value: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OFFICE,
+    tooltipMessage: i18next.t(`${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OFFICE}.tooltipMessage`)
+  },
+  {
+    id: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.CHANGE_STATE,
+    label: i18next.t(`${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.CHANGE_STATE}.label`),
+    value: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.CHANGE_STATE,
+    tooltipMessage: i18next.t(
+      `${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.CHANGE_STATE}.tooltipMessage`
+    )
+  },
+  {
+    id: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OTHERS,
+    label: i18next.t(`${I18N_RESOURCE}:${ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OTHERS}.label`),
+    value: ACTIONS_NOTIFICATIONS_OPTIONS_IDS.OTHERS
+  }
+];
+
+export const DEFAULT_CARDS_NOTIFICATION_CONFIG = {
+  isActive: true,
+  statesToNotify: Object.values(ACTIONS_NOTIFICATIONS_OPTIONS_IDS)
+};

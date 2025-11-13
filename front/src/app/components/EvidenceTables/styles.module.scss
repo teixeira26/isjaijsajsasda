@@ -1,0 +1,12 @@
+@import 'imports';
+
+$select-width: 300px;
+
+.select-container {
+  width: $select-width;
+  height: 56px;
+}
+
+.options-container {
+  width: 300px;
+}

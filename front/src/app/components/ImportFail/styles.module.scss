@@ -1,0 +1,54 @@
+@import 'imports';
+
+.container {
+  padding: 10px 20px;
+  position: relative;
+}
+
+.error-icon {
+  path {
+    stroke: $red-error;
+  }
+}
+
+.options-container {
+  @extend .column, .center, .middle;
+  position: absolute;
+  padding: 16px;
+
+  left: -390px;
+  top: -140px;
+  z-index: 5;
+  width: 428px;
+  height: 153px;
+  background: $white;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px 8px 0px 8px;
+}
+
+.first-row {
+  @extend .row, .center, .middle, .m-bottom-6;
+}
+
+.error-text {
+  @extend .title-2-no-weight, .regular;
+
+  color: $tuna;
+}
+
+.import-fail-icon {
+  margin-right: 18px;
+  min-width: 52px;
+}
+
+.second-row {
+  @extend .row, .space-between;
+}
+
+.cancel-button {
+  @extend .secondary-button, .m-right-8;
+}
+
+.retry-button {
+  @extend .error-button;
+}

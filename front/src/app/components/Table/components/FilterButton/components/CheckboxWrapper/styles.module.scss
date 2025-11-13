@@ -1,0 +1,10 @@
+@import 'imports';
+
+.container {
+  @extend .row, .m-bottom-2;
+}
+
+.label {
+  @extend .subtitle-no-weight, .m-left-2;
+  color: $ubuntu-black;
+}

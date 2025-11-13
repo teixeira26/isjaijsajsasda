@@ -1,0 +1,16 @@
+@import 'imports';
+
+.container {
+  @extend .column, .middle, .center
+}
+
+.animation {
+  width: 175px;
+  height: 166px;
+  margin-bottom: 30px;
+}
+
+.title {
+  @extend .medium-text-no-weight, .barlow-font-family, .bold;
+  color: $gray;
+}

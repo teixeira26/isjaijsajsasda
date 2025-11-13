@@ -1,0 +1,24 @@
+@import "imports";
+
+.icon {
+  cursor: pointer;
+}
+
+.icon-container {
+  @extend .row, .center, .middle;
+}
+
+.comments {
+  path {
+    fill: $dark-blue;
+  }
+}
+
+.description {
+  @extend .row, .start, 
+  .text-uppercase, .large-text-no-weight;
+}
+
+.description-label {
+  @include max-lines(2);
+}

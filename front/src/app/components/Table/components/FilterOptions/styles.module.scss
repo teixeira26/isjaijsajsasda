@@ -1,0 +1,9 @@
+@import "imports";
+
+.container {
+  @extend .row, .middle, .space-between, .full-width;
+}
+
+.inner-container {
+  @extend .row, .middle
+}

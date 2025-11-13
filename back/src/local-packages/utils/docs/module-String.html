@@ -1,0 +1,2611 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Adding favicon -->
+    
+    <link rel="icon" href="./static/favicon.png" />
+    
+
+    <!-- Adding meta -->
+    
+
+    <!-- Adding external script-->
+    
+
+    <!-- Adding external style-->
+    
+
+    <!-- Adding scripts-->
+    
+
+    <!-- Adding style-->
+    
+    
+    <link type="text/css" rel="stylesheet" href="styles.css">
+    
+    
+
+    <!-- Adding overlay script-->
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/overlayscrollbars/1.13.0/js/OverlayScrollbars.min.js"
+      integrity="sha512-5R3ngaUdvyhXkQkIqTf/k+Noq3phjmrqlUQyQYbgfI34Mzcx7vLIIYTy/K1VMHkL33T709kfh5y6R9Xy/Cbt7Q=="
+      crossorigin="anonymous"></script>
+    
+
+    <!-- Adding overlay style-->
+    
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/overlayscrollbars/1.13.0/css/OverlayScrollbars.min.css"
+      integrity="sha512-pYQcc5kgavar0ah58/O8hw/6Tbo3mWlmQTmvoi1i96cBz7jQYS9as5J+Nfy32rAHY6CgR9ExwnFMcBdGVcKM7g=="
+      crossorigin="anonymous" />
+    
+
+
+    <title>
+      String
+    </title>
+
+    <!--[if lt IE 9]>
+      <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <link type="text/css" rel="stylesheet" href="styles/third-party/ionicons.min.css">
+    <link type="text/css" rel="stylesheet" href="styles/third-party/prettify-tomorrow.css">
+    <link type="text/css" rel="stylesheet" href="styles/reset.css">
+    <link type="text/css" rel="stylesheet" href="styles/clean-jsdoc-theme-base.css">
+    <link type="text/css" rel="stylesheet" href="styles/clean-jsdoc-theme-dark.css">
+    
+    <svg aria-hidden="true" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+    style="display:none">
+    <defs>
+        <symbol id="copy-icon" viewbox="0 0 488.3 488.3">
+            <g>
+                <path
+                    d="M314.25,85.4h-227c-21.3,0-38.6,17.3-38.6,38.6v325.7c0,21.3,17.3,38.6,38.6,38.6h227c21.3,0,38.6-17.3,38.6-38.6V124    C352.75,102.7,335.45,85.4,314.25,85.4z M325.75,449.6c0,6.4-5.2,11.6-11.6,11.6h-227c-6.4,0-11.6-5.2-11.6-11.6V124    c0-6.4,5.2-11.6,11.6-11.6h227c6.4,0,11.6,5.2,11.6,11.6V449.6z" />
+                <path
+                    d="M401.05,0h-227c-21.3,0-38.6,17.3-38.6,38.6c0,7.5,6,13.5,13.5,13.5s13.5-6,13.5-13.5c0-6.4,5.2-11.6,11.6-11.6h227    c6.4,0,11.6,5.2,11.6,11.6v325.7c0,6.4-5.2,11.6-11.6,11.6c-7.5,0-13.5,6-13.5,13.5s6,13.5,13.5,13.5c21.3,0,38.6-17.3,38.6-38.6    V38.6C439.65,17.3,422.35,0,401.05,0z" />
+            </g>
+        </symbol>
+        <symbol id='search-icon' viewBox="0 0 512 512">
+            <g>
+                <g>
+                    <path
+                        d="M225.474,0C101.151,0,0,101.151,0,225.474c0,124.33,101.151,225.474,225.474,225.474    c124.33,0,225.474-101.144,225.474-225.474C450.948,101.151,349.804,0,225.474,0z M225.474,409.323    c-101.373,0-183.848-82.475-183.848-183.848S124.101,41.626,225.474,41.626s183.848,82.475,183.848,183.848    S326.847,409.323,225.474,409.323z" />
+                </g>
+            </g>
+            <g>
+                <g>
+                    <path
+                        d="M505.902,476.472L386.574,357.144c-8.131-8.131-21.299-8.131-29.43,0c-8.131,8.124-8.131,21.306,0,29.43l119.328,119.328    c4.065,4.065,9.387,6.098,14.715,6.098c5.321,0,10.649-2.033,14.715-6.098C514.033,497.778,514.033,484.596,505.902,476.472z" />
+                </g>
+            </g>
+        </symbol>
+        <symbol id="down-icon" viewBox="0 0 16 16">
+            <path 
+                fill-rule="evenodd" 
+                clip-rule="evenodd" 
+                d="M12.7803 6.21967C13.0732 6.51256 13.0732 6.98744 12.7803 7.28033L8.53033 11.5303C8.23744 11.8232 7.76256 11.8232 7.46967 11.5303L3.21967 7.28033C2.92678 6.98744 2.92678 6.51256 3.21967 6.21967C3.51256 5.92678 3.98744 5.92678 4.28033 6.21967L8 9.93934L11.7197 6.21967C12.0126 5.92678 12.4874 5.92678 12.7803 6.21967Z"
+            >
+            </path>
+        </symbol>
+    </defs>
+</svg>
+  </head>
+
+  <body>
+
+    <nav class="navbar" id="navbar">
+      <h2><a href="index.html"><img src='./static/zerf.png' class='logo' /></a></h2><div class="search-box" id="search-box"><div class="search-box-input-container"><input class="search-box-input" type="text" placeholder="Search..." id="search-box-input" /><svg class="search-icon" alt="search-icon"><use xlink:href="#search-icon"></use></svg></div><div class="search-item-container" id="search-item-container"><ul class="search-item-ul" id="search-item-ul"></ul></div></div><div class="sidebar-main-content" id="sidebar-main-content"><div class="accordion collapsed" id="4627816" > <h3 class="accordion-heading">Modules<svg><use xlink:href="#down-icon"></use></svg></h3><ul class="accordion-content"><li class="accordion collapsed child" id=705687><div class="accordion-heading child"><a href="module-Array.html">Array</a><svg><use xlink:href="#down-icon"></use></svg></div><ul class='methods accordion-content'><li data-type='method'><a href="module-Array.html#.arrayOfIndexes">arrayOfIndexes</a></li><li data-type='method'><a href="module-Array.html#.findAndUpdate">findAndUpdate</a></li><li data-type='method'><a href="module-Array.html#.isArray">isArray</a></li><li data-type='method'><a href="module-Array.html#.lastItemArray">lastItemArray</a></li><li data-type='method'><a href="module-Array.html#.mapObjectValuesToArray">mapObjectValuesToArray</a></li><li data-type='method'><a href="module-Array.html#.removeDuplicates">removeDuplicates</a></li><li data-type='method'><a href="module-Array.html#.sortArrayByOrder">sortArrayByOrder</a></li><li data-type='method'><a href="module-Array.html#.splitArray">splitArray</a></li><li data-type='method'><a href="module-Array.html#.stringArrayToObject">stringArrayToObject</a></li><li data-type='method'><a href="module-Array.html#.sum">sum</a></li><li data-type='method'><a href="module-Array.html#.sumBy">sumBy</a></li></ul></li><li class="accordion collapsed child" id=8694936><div class="accordion-heading child"><a href="module-Date.html">Date</a><svg><use xlink:href="#down-icon"></use></svg></div><ul class='methods accordion-content'><li data-type='method'><a href="module-Date.html#.addDays">addDays</a></li><li data-type='method'><a href="module-Date.html#.addHours">addHours</a></li><li data-type='method'><a href="module-Date.html#.addMinutes">addMinutes</a></li><li data-type='method'><a href="module-Date.html#.addYears">addYears</a></li><li data-type='method'><a href="module-Date.html#.buildDateES">buildDateES</a></li><li data-type='method'><a href="module-Date.html#.buildFullDateES">buildFullDateES</a></li><li data-type='method'><a href="module-Date.html#.dateToTime">dateToTime</a></li><li data-type='method'><a href="module-Date.html#.dateToUTC">dateToUTC</a></li><li data-type='method'><a href="module-Date.html#.formatDate">formatDate</a></li><li data-type='method'><a href="module-Date.html#.formatDateES">formatDateES</a></li><li data-type='method'><a href="module-Date.html#.formatTime">formatTime</a></li><li data-type='method'><a href="module-Date.html#.getDatesRange">getDatesRange</a></li><li data-type='method'><a href="module-Date.html#.getFilteredDatesRange">getFilteredDatesRange</a></li><li data-type='method'><a href="module-Date.html#.getNumberOfDaysBetween">getNumberOfDaysBetween</a></li><li data-type='method'><a href="module-Date.html#.getTimeRange">getTimeRange</a></li><li data-type='method'><a href="module-Date.html#.getWorkingDatesRange">getWorkingDatesRange</a></li><li data-type='method'><a href="module-Date.html#.isAfter">isAfter</a></li><li data-type='method'><a href="module-Date.html#.isAfterNow">isAfterNow</a></li><li data-type='method'><a href="module-Date.html#.isAValidDay">isAValidDay</a></li><li data-type='method'><a href="module-Date.html#.isBefore">isBefore</a></li><li data-type='method'><a href="module-Date.html#.isBeforeNow">isBeforeNow</a></li><li data-type='method'><a href="module-Date.html#.isDateTimeBefore">isDateTimeBefore</a></li><li data-type='method'><a href="module-Date.html#.isFromCurrentYear">isFromCurrentYear</a></li><li data-type='method'><a href="module-Date.html#.isOutOfRange">isOutOfRange</a></li><li data-type='method'><a href="module-Date.html#.isSameDate">isSameDate</a></li><li data-type='method'><a href="module-Date.html#.isSameWeekDay">isSameWeekDay</a></li><li data-type='method'><a href="module-Date.html#.isValidDate">isValidDate</a></li><li data-type='method'><a href="module-Date.html#.isWeekendDay">isWeekendDay</a></li><li data-type='method'><a href="module-Date.html#.isWorkingDay">isWorkingDay</a></li><li data-type='method'><a href="module-Date.html#.mapDatesToYears">mapDatesToYears</a></li><li data-type='method'><a href="module-Date.html#.passedMoreThanNdays">passedMoreThanNdays</a></li></ul></li><li class="accordion collapsed child" id=4608651><div class="accordion-heading child"><a href="module-Number.html">Number</a><svg><use xlink:href="#down-icon"></use></svg></div><ul class='methods accordion-content'><li data-type='method'><a href="module-Number.html#.convertDecimal">convertDecimal</a></li><li data-type='method'><a href="module-Number.html#.formatCurrency">formatCurrency</a></li><li data-type='method'><a href="module-Number.html#.formatPercentage">formatPercentage</a></li><li data-type='method'><a href="module-Number.html#.inRange">inRange</a></li><li data-type='method'><a href="module-Number.html#.isEven">isEven</a></li><li data-type='method'><a href="module-Number.html#.isFloat">isFloat</a></li><li data-type='method'><a href="module-Number.html#.isInteger">isInteger</a></li><li data-type='method'><a href="module-Number.html#.isNumber">isNumber</a></li><li data-type='method'><a href="module-Number.html#.isOdd">isOdd</a></li><li data-type='method'><a href="module-Number.html#.random">random</a></li></ul></li><li class="accordion collapsed child" id=2874128><div class="accordion-heading child"><a href="module-Object.html">Object</a><svg><use xlink:href="#down-icon"></use></svg></div><ul class='methods accordion-content'><li data-type='method'><a href="module-Object.html#.assignValueToAllKeys">assignValueToAllKeys</a></li><li data-type='method'><a href="module-Object.html#.convertToDotNotation">convertToDotNotation</a></li><li data-type='method'><a href="module-Object.html#.deleteNull">deleteNull</a></li><li data-type='method'><a href="module-Object.html#.deleteUndefined">deleteUndefined</a></li><li data-type='method'><a href="module-Object.html#.findKeyByValue">findKeyByValue</a></li><li data-type='method'><a href="module-Object.html#.generatePKObject">generatePKObject</a></li><li data-type='method'><a href="module-Object.html#.getComposedKeyValue">getComposedKeyValue</a></li><li data-type='method'><a href="module-Object.html#.isEmptyObject">isEmptyObject</a></li><li data-type='method'><a href="module-Object.html#.isObject">isObject</a></li><li data-type='method'><a href="module-Object.html#.merge">merge</a></li><li data-type='method'><a href="module-Object.html#.objectToCamelCase">objectToCamelCase</a></li><li data-type='method'><a href="module-Object.html#.objectToSnakeCase">objectToSnakeCase</a></li><li data-type='method'><a href="module-Object.html#.objectTrim">objectTrim</a></li><li data-type='method'><a href="module-Object.html#.removeEmptyKeys">removeEmptyKeys</a></li></ul></li><li class="accordion collapsed child" id=7008819><div class="accordion-heading child"><a href="module-Phone.html">Phone</a><svg><use xlink:href="#down-icon"></use></svg></div><ul class='methods accordion-content'><li data-type='method'><a href="module-Phone.html#.formatPhoneNumber">formatPhoneNumber</a></li><li data-type='method'><a href="module-Phone.html#.getCleanedPhoneNumber">getCleanedPhoneNumber</a></li></ul></li><li class="accordion collapsed child" id=9555593><div class="accordion-heading child"><a href="module-String.html">String</a><svg><use xlink:href="#down-icon"></use></svg></div><ul class='methods accordion-content'><li data-type='method'><a href="module-String.html#.camelToSnakeCase">camelToSnakeCase</a></li><li data-type='method'><a href="module-String.html#.capitalize">capitalize</a></li><li data-type='method'><a href="module-String.html#.concatenate">concatenate</a></li><li data-type='method'><a href="module-String.html#.decapitalize">decapitalize</a></li><li data-type='method'><a href="module-String.html#.dropNCharacters">dropNCharacters</a></li><li data-type='method'><a href="module-String.html#.getFirstWordFrom">getFirstWordFrom</a></li><li data-type='method'><a href="module-String.html#.hyphensToCamelCase">hyphensToCamelCase</a></li><li data-type='method'><a href="module-String.html#.isBlank">isBlank</a></li><li data-type='method'><a href="module-String.html#.isString">isString</a></li><li data-type='method'><a href="module-String.html#.onlyNumbers">onlyNumbers</a></li><li data-type='method'><a href="module-String.html#.removeNumbers">removeNumbers</a></li><li data-type='method'><a href="module-String.html#.repeat">repeat</a></li><li data-type='method'><a href="module-String.html#.replaceSpacesWithDashes">replaceSpacesWithDashes</a></li><li data-type='method'><a href="module-String.html#.reverse">reverse</a></li><li data-type='method'><a href="module-String.html#.snakeToCamelCase">snakeToCamelCase</a></li><li data-type='method'><a href="module-String.html#.takeNCharacters">takeNCharacters</a></li><li data-type='method'><a href="module-String.html#.takeSubstringUntil">takeSubstringUntil</a></li></ul></li><li class="accordion collapsed child" id=2502936><div class="accordion-heading child"><a href="module-Validations.html">Validations</a><svg><use xlink:href="#down-icon"></use></svg></div><ul class='methods accordion-content'><li data-type='method'><a href="module-Validations.html#.isValidEmail">isValidEmail</a></li></ul></li></ul> </div>
+      
+
+    </nav>
+    <div class="navbar-ham" id="navbar-ham">
+      <div>
+        <div class="first"></div>
+        <div class="second"></div>
+        <div class="third"></div>
+      </div>
+    </div>
+
+    <div id="main" class="main-content">
+      
+      <h1 id='page-title' class="page-title">
+        String
+      </h1>
+      
+
+      
+
+
+
+
+<section>
+
+
+<header>
+    
+        
+    
+</header>
+
+
+<article>
+    <div class="container-overview">
+    
+        
+
+        
+    
+    </div>
+
+    
+
+    
+
+    
+
+     
+
+    
+
+    
+        <h3 class="subsection-title">Members</h3>
+
+        
+            
+<h4 class="name" id=".stringsEquals">
+    <a href="#.stringsEquals">#</a>
+    <span class="type-signature">(static, constant) </span>stringsEquals<span class="type-signature"></span>
+</h4>
+
+
+
+
+<div class="description">
+    Check if two given strings are equals
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+    
+
+    
+        <h3 class="subsection-title">Methods</h3>
+
+        
+            
+
+    
+
+    <h4 class="name" id=".camelToSnakeCase">
+        <a href="#.camelToSnakeCase">#</a>
+        <span class="type-signature">(static) </span>camelToSnakeCase<span class="signature">(string)</span><span class="type-signature"> &rarr; {string}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Converts a camel case to snake case.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>string</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">string</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">Camel case string</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    Snake case string
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">string</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns 'san_lorenzo'
+camelToSnakeCase('sanLorenzo');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".capitalize">
+        <a href="#.capitalize">#</a>
+        <span class="type-signature">(static) </span>capitalize<span class="signature">(string)</span><span class="type-signature"> &rarr; {string}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Converts first character of a string to uppercase letter and lowercases all other characters, if any.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>string</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">string</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">String to be capitalized</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    Capitalized string
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">string</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns 'Cuervo'
+capitalize('cUeRvO');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".concatenate">
+        <a href="#.concatenate">#</a>
+        <span class="type-signature">(static) </span>concatenate<span class="signature">(&hellip;strings)</span><span class="type-signature"> &rarr; {string}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Given n strings, concatenates them into a new string.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+        <th>Attributes</th>
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>strings</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">string</span>
+
+
+            
+            </td>
+
+            
+                <td class="attributes">
+                
+
+                
+
+                
+                    &lt;repeatable><br>
+                
+                </td>
+            
+
+            
+
+            <td class="description last">Strings to be concatenated</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    Concatenated string
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">string</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns 'San Lorenzo de Almagro'
+concatenate('San', 'Lorenzo', 'de', 'Almagro');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".decapitalize">
+        <a href="#.decapitalize">#</a>
+        <span class="type-signature">(static) </span>decapitalize<span class="signature">(string)</span><span class="type-signature"> &rarr; {string}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Converts first character of a string to lowercase letter.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>string</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">string</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">String to be decapitalized</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    Decapitalized string
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">string</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns 'cuervo'
+decapitalize('Cuervo');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".dropNCharacters">
+        <a href="#.dropNCharacters">#</a>
+        <span class="type-signature">(static) </span>dropNCharacters<span class="signature">(n)</span><span class="type-signature"> &rarr; {function}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Given a number n of characters, returns a function that drops the first N characters of a string.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>n</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">number</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">Number of characters</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    Function to be applied
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">function</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns function
+const drop4Characters = dropNCharacters(4);
+// returns 'ng'
+drop4Characters('string');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".getFirstWordFrom">
+        <a href="#.getFirstWordFrom">#</a>
+        <span class="type-signature">(static) </span>getFirstWordFrom<span class="signature">(string)</span><span class="type-signature"> &rarr; {string}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Gets the first word from the given string.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>string</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">string</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">String</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    First word of the given string
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">string</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns 'San'
+getFirstWordFrom('San Lorenzo de Almagro');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".hyphensToCamelCase">
+        <a href="#.hyphensToCamelCase">#</a>
+        <span class="type-signature">(static) </span>hyphensToCamelCase<span class="signature">(str)</span><span class="type-signature"> &rarr; {string}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Given a string with hyphens, returns a camel cased string.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>str</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">string</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">String with hyphens</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    Camel case string
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">string</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns 'sanLorenzo'
+hyphensToCamelCase('san-lorenzo')</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".isBlank">
+        <a href="#.isBlank">#</a>
+        <span class="type-signature">(static) </span>isBlank<span class="signature">(string)</span><span class="type-signature"> &rarr; {boolean}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Given a value, returns a boolean that indicates if it's a blank string.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>string</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">string</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">Value to be checked</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    Is blank?
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">boolean</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Examples</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns true
+isBlank('');</code></pre>
+    
+    
+    </div>
+
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns false
+isBlank('Cuervo');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".isString">
+        <a href="#.isString">#</a>
+        <span class="type-signature">(static) </span>isString<span class="signature">(value)</span><span class="type-signature"> &rarr; {boolean}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Given a value, returns a boolean that indicates if it's a string.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>value</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">*</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">Value to be checked</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    Is a string?
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">boolean</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Examples</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns true
+isString('Cuervo');</code></pre>
+    
+    
+    </div>
+
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns false
+isString(10);</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".onlyNumbers">
+        <a href="#.onlyNumbers">#</a>
+        <span class="type-signature">(static) </span>onlyNumbers<span class="signature">(string)</span><span class="type-signature"> &rarr; {string}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Returns a string with only numbers, removing all other kind of characters.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>string</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">string</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">String</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    String of numbers
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">string</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns '1234555556789'
+onlyNumbers('1234s5t5r5i5n5g6789');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".removeNumbers">
+        <a href="#.removeNumbers">#</a>
+        <span class="type-signature">(static) </span>removeNumbers<span class="signature">(string)</span><span class="type-signature"> &rarr; {string}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Removes all numbers of a string.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>string</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">string</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">String</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    String without numbers
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">string</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns 'string'
+removeNumbers('1234s5t5r5i5n5g6789');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".repeat">
+        <a href="#.repeat">#</a>
+        <span class="type-signature">(static) </span>repeat<span class="signature">(n)</span><span class="type-signature"> &rarr; {function}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Given a number n of characters, returns a function that repeats a string n times.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>n</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">number</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">Number</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    Function to be applied
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">function</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns function
+const repeat3times = repeat(3);
+// returns 'CuervoCuervoCuervo'
+repeat3times('Cuervo');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".replaceSpacesWithDashes">
+        <a href="#.replaceSpacesWithDashes">#</a>
+        <span class="type-signature">(static) </span>replaceSpacesWithDashes<span class="signature">(string)</span><span class="type-signature"> &rarr; {string}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Replaces all spaces of a string with dashes.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>string</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">string</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">String</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    String with dashes instead of spaces
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">string</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns 'San-Lorenzo-de-Almagro'
+replaceSpacesWithDashes('San Lorenzo de Almagro');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".reverse">
+        <a href="#.reverse">#</a>
+        <span class="type-signature">(static) </span>reverse<span class="signature">(string)</span><span class="type-signature"> &rarr; {string}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Reverses the characters of a string.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>string</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">string</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">String</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    Reversed string
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">string</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns 'ovreuC'
+reverse('Cuervo');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".snakeToCamelCase">
+        <a href="#.snakeToCamelCase">#</a>
+        <span class="type-signature">(static) </span>snakeToCamelCase<span class="signature">(string)</span><span class="type-signature"> &rarr; {string}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Converts a snake case to camel case.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>string</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">string</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">Snake case string</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    Camel case string
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">string</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns 'sanLorenzo'
+snakeToCamelCase('san_lorenzo');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".takeNCharacters">
+        <a href="#.takeNCharacters">#</a>
+        <span class="type-signature">(static) </span>takeNCharacters<span class="signature">(n)</span><span class="type-signature"> &rarr; {function}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Given a number n of characters, returns a function that takes the first N characters of a string.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>n</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">number</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">Number of characters</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    Function to be applied
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">function</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns function
+const take4Characters = takeNCharacters(4);
+// returns 'stri'
+take4Characters('string');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+            
+
+    
+
+    <h4 class="name" id=".takeSubstringUntil">
+        <a href="#.takeSubstringUntil">#</a>
+        <span class="type-signature">(static) </span>takeSubstringUntil<span class="signature">(character, string)</span><span class="type-signature"> &rarr; {string}</span>
+    </h4>
+
+    
+
+
+
+    <div class="description">
+        Given a character and a string, takes the first n characters different to the given character of the string.
+    </div>
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Parameters:</strong>
+        
+
+<table class="params">
+    <thead>
+    <tr>
+        
+        <th>Name</th>
+        
+
+        <th>Type</th>
+
+        
+
+        
+
+        <th class="last">Description</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    
+
+        <tr>
+            
+                <td class="name"><code>character</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">string</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">Character</td>
+        </tr>
+
+    
+
+        <tr>
+            
+                <td class="name"><code>string</code></td>
+            
+
+            <td class="type">
+            
+                
+<span class="param-type">string</span>
+
+
+            
+            </td>
+
+            
+
+            
+
+            <td class="description last">String</td>
+        </tr>
+
+    
+    </tbody>
+</table>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="method-member-container mt-20">
+    <strong>Returns:</strong>
+        
+            
+<div class="param-desc">
+    The first n characters different to the given character of the string
+</div>
+
+
+
+<dl class="param-type">
+    <dt>
+        Type
+    </dt>
+    <dd>
+        
+<span class="param-type">string</span>
+
+
+    </dd>
+</dl>
+
+            
+    </div>
+
+
+
+    <div class="method-member-container flex flex-col w-100 overflow-auto mt-20">
+        <strong>Example</strong>
+        
+    <div class="rel">
+    <pre class="prettyprint"><code>// returns '/recover'
+takeSubstringUntil('?', '/recover?token=');</code></pre>
+    
+    
+    </div>
+
+    </div>
+
+
+        
+    
+
+    
+
+    
+</article>
+
+</section>
+
+
+
+
+    </div>
+
+    <footer class="footer" id="footer">
+      
+    </footer>
+
+    <script src="scripts/third-party/prettify.js"></script>
+    <script src="scripts/third-party/lang-css.js"></script>
+    <script type="text/javascript" src="scripts/misc.js"></script>
+
+    <script>prettyPrint();</script>
+    <script src="scripts/linenumber.js"></script>
+    <script src="scripts/fix-code-block.js"></script>
+    <script src="scripts/fix-navbar.js"></script>
+    
+      <script src="scripts/search.js"></script>
+      <script src="scripts/third-party/fuse.js"></script>
+      <script>
+        var list = [{"title":"Array","link":"<a href=\"module-Array.html\">Array</a>"},{"title":"module:Array.arrayOfIndexes","link":"<a href=\"module-Array.html#.arrayOfIndexes\">module:Array &rtrif; arrayOfIndexes</a>"},{"title":"module:Array.findAndUpdate","link":"<a href=\"module-Array.html#.findAndUpdate\">module:Array &rtrif; findAndUpdate</a>"},{"title":"module:Array.isArray","link":"<a href=\"module-Array.html#.isArray\">module:Array &rtrif; isArray</a>"},{"title":"module:Array.lastItemArray","link":"<a href=\"module-Array.html#.lastItemArray\">module:Array &rtrif; lastItemArray</a>"},{"title":"module:Array.mapObjectValuesToArray","link":"<a href=\"module-Array.html#.mapObjectValuesToArray\">module:Array &rtrif; mapObjectValuesToArray</a>"},{"title":"module:Array.removeDuplicates","link":"<a href=\"module-Array.html#.removeDuplicates\">module:Array &rtrif; removeDuplicates</a>"},{"title":"module:Array.sortArrayByOrder","link":"<a href=\"module-Array.html#.sortArrayByOrder\">module:Array &rtrif; sortArrayByOrder</a>"},{"title":"module:Array.splitArray","link":"<a href=\"module-Array.html#.splitArray\">module:Array &rtrif; splitArray</a>"},{"title":"module:Array.stringArrayToObject","link":"<a href=\"module-Array.html#.stringArrayToObject\">module:Array &rtrif; stringArrayToObject</a>"},{"title":"module:Array.sum","link":"<a href=\"module-Array.html#.sum\">module:Array &rtrif; sum</a>"},{"title":"module:Array.sumBy","link":"<a href=\"module-Array.html#.sumBy\">module:Array &rtrif; sumBy</a>"},{"title":"Date","link":"<a href=\"module-Date.html\">Date</a>"},{"title":"module:Date.addDays","link":"<a href=\"module-Date.html#.addDays\">module:Date &rtrif; addDays</a>"},{"title":"module:Date.addHours","link":"<a href=\"module-Date.html#.addHours\">module:Date &rtrif; addHours</a>"},{"title":"module:Date.addMinutes","link":"<a href=\"module-Date.html#.addMinutes\">module:Date &rtrif; addMinutes</a>"},{"title":"module:Date.addYears","link":"<a href=\"module-Date.html#.addYears\">module:Date &rtrif; addYears</a>"},{"title":"module:Date.buildDateES","link":"<a href=\"module-Date.html#.buildDateES\">module:Date &rtrif; buildDateES</a>"},{"title":"module:Date.buildFullDateES","link":"<a href=\"module-Date.html#.buildFullDateES\">module:Date &rtrif; buildFullDateES</a>"},{"title":"module:Date.dateToTime","link":"<a href=\"module-Date.html#.dateToTime\">module:Date &rtrif; dateToTime</a>"},{"title":"module:Date.dateToUTC","link":"<a href=\"module-Date.html#.dateToUTC\">module:Date &rtrif; dateToUTC</a>"},{"title":"module:Date.formatDate","link":"<a href=\"module-Date.html#.formatDate\">module:Date &rtrif; formatDate</a>"},{"title":"module:Date.formatDateES","link":"<a href=\"module-Date.html#.formatDateES\">module:Date &rtrif; formatDateES</a>"},{"title":"module:Date.formatTime","link":"<a href=\"module-Date.html#.formatTime\">module:Date &rtrif; formatTime</a>"},{"title":"module:Date.getDatesRange","link":"<a href=\"module-Date.html#.getDatesRange\">module:Date &rtrif; getDatesRange</a>"},{"title":"module:Date.getFilteredDatesRange","link":"<a href=\"module-Date.html#.getFilteredDatesRange\">module:Date &rtrif; getFilteredDatesRange</a>"},{"title":"module:Date.getNumberOfDaysBetween","link":"<a href=\"module-Date.html#.getNumberOfDaysBetween\">module:Date &rtrif; getNumberOfDaysBetween</a>"},{"title":"module:Date.getTimeRange","link":"<a href=\"module-Date.html#.getTimeRange\">module:Date &rtrif; getTimeRange</a>"},{"title":"module:Date.getWorkingDatesRange","link":"<a href=\"module-Date.html#.getWorkingDatesRange\">module:Date &rtrif; getWorkingDatesRange</a>"},{"title":"module:Date.isAfter","link":"<a href=\"module-Date.html#.isAfter\">module:Date &rtrif; isAfter</a>"},{"title":"module:Date.isAfterNow","link":"<a href=\"module-Date.html#.isAfterNow\">module:Date &rtrif; isAfterNow</a>"},{"title":"module:Date.isAValidDay","link":"<a href=\"module-Date.html#.isAValidDay\">module:Date &rtrif; isAValidDay</a>"},{"title":"module:Date.isBefore","link":"<a href=\"module-Date.html#.isBefore\">module:Date &rtrif; isBefore</a>"},{"title":"module:Date.isBeforeNow","link":"<a href=\"module-Date.html#.isBeforeNow\">module:Date &rtrif; isBeforeNow</a>"},{"title":"module:Date.isDateTimeBefore","link":"<a href=\"module-Date.html#.isDateTimeBefore\">module:Date &rtrif; isDateTimeBefore</a>"},{"title":"module:Date.isFromCurrentYear","link":"<a href=\"module-Date.html#.isFromCurrentYear\">module:Date &rtrif; isFromCurrentYear</a>"},{"title":"module:Date.isOutOfRange","link":"<a href=\"module-Date.html#.isOutOfRange\">module:Date &rtrif; isOutOfRange</a>"},{"title":"module:Date.isSameDate","link":"<a href=\"module-Date.html#.isSameDate\">module:Date &rtrif; isSameDate</a>"},{"title":"module:Date.isSameWeekDay","link":"<a href=\"module-Date.html#.isSameWeekDay\">module:Date &rtrif; isSameWeekDay</a>"},{"title":"module:Date.isValidDate","link":"<a href=\"module-Date.html#.isValidDate\">module:Date &rtrif; isValidDate</a>"},{"title":"module:Date.isWeekendDay","link":"<a href=\"module-Date.html#.isWeekendDay\">module:Date &rtrif; isWeekendDay</a>"},{"title":"module:Date.isWorkingDay","link":"<a href=\"module-Date.html#.isWorkingDay\">module:Date &rtrif; isWorkingDay</a>"},{"title":"module:Date.mapDatesToYears","link":"<a href=\"module-Date.html#.mapDatesToYears\">module:Date &rtrif; mapDatesToYears</a>"},{"title":"module:Date.passedMoreThanNdays","link":"<a href=\"module-Date.html#.passedMoreThanNdays\">module:Date &rtrif; passedMoreThanNdays</a>"},{"title":"Number","link":"<a href=\"module-Number.html\">Number</a>"},{"title":"module:Number.convertDecimal","link":"<a href=\"module-Number.html#.convertDecimal\">module:Number &rtrif; convertDecimal</a>"},{"title":"module:Number.formatCurrency","link":"<a href=\"module-Number.html#.formatCurrency\">module:Number &rtrif; formatCurrency</a>"},{"title":"module:Number.formatPercentage","link":"<a href=\"module-Number.html#.formatPercentage\">module:Number &rtrif; formatPercentage</a>"},{"title":"module:Number.inRange","link":"<a href=\"module-Number.html#.inRange\">module:Number &rtrif; inRange</a>"},{"title":"module:Number.isEven","link":"<a href=\"module-Number.html#.isEven\">module:Number &rtrif; isEven</a>"},{"title":"module:Number.isFloat","link":"<a href=\"module-Number.html#.isFloat\">module:Number &rtrif; isFloat</a>"},{"title":"module:Number.isInteger","link":"<a href=\"module-Number.html#.isInteger\">module:Number &rtrif; isInteger</a>"},{"title":"module:Number.isNumber","link":"<a href=\"module-Number.html#.isNumber\">module:Number &rtrif; isNumber</a>"},{"title":"module:Number.isOdd","link":"<a href=\"module-Number.html#.isOdd\">module:Number &rtrif; isOdd</a>"},{"title":"module:Number.random","link":"<a href=\"module-Number.html#.random\">module:Number &rtrif; random</a>"},{"title":"Object","link":"<a href=\"module-Object.html\">Object</a>"},{"title":"module:Object.assignValueToAllKeys","link":"<a href=\"module-Object.html#.assignValueToAllKeys\">module:Object &rtrif; assignValueToAllKeys</a>"},{"title":"module:Object.convertToDotNotation","link":"<a href=\"module-Object.html#.convertToDotNotation\">module:Object &rtrif; convertToDotNotation</a>"},{"title":"module:Object.deleteNull","link":"<a href=\"module-Object.html#.deleteNull\">module:Object &rtrif; deleteNull</a>"},{"title":"module:Object.deleteUndefined","link":"<a href=\"module-Object.html#.deleteUndefined\">module:Object &rtrif; deleteUndefined</a>"},{"title":"module:Object.findKeyByValue","link":"<a href=\"module-Object.html#.findKeyByValue\">module:Object &rtrif; findKeyByValue</a>"},{"title":"module:Object.generatePKObject","link":"<a href=\"module-Object.html#.generatePKObject\">module:Object &rtrif; generatePKObject</a>"},{"title":"module:Object.getComposedKeyValue","link":"<a href=\"module-Object.html#.getComposedKeyValue\">module:Object &rtrif; getComposedKeyValue</a>"},{"title":"module:Object.isEmptyObject","link":"<a href=\"module-Object.html#.isEmptyObject\">module:Object &rtrif; isEmptyObject</a>"},{"title":"module:Object.isObject","link":"<a href=\"module-Object.html#.isObject\">module:Object &rtrif; isObject</a>"},{"title":"module:Object.merge","link":"<a href=\"module-Object.html#.merge\">module:Object &rtrif; merge</a>"},{"title":"module:Object.objectToCamelCase","link":"<a href=\"module-Object.html#.objectToCamelCase\">module:Object &rtrif; objectToCamelCase</a>"},{"title":"module:Object.objectToSnakeCase","link":"<a href=\"module-Object.html#.objectToSnakeCase\">module:Object &rtrif; objectToSnakeCase</a>"},{"title":"module:Object.objectTrim","link":"<a href=\"module-Object.html#.objectTrim\">module:Object &rtrif; objectTrim</a>"},{"title":"module:Object.removeEmptyKeys","link":"<a href=\"module-Object.html#.removeEmptyKeys\">module:Object &rtrif; removeEmptyKeys</a>"},{"title":"Phone","link":"<a href=\"module-Phone.html\">Phone</a>"},{"title":"module:Phone.formatPhoneNumber","link":"<a href=\"module-Phone.html#.formatPhoneNumber\">module:Phone &rtrif; formatPhoneNumber</a>"},{"title":"module:Phone.getCleanedPhoneNumber","link":"<a href=\"module-Phone.html#.getCleanedPhoneNumber\">module:Phone &rtrif; getCleanedPhoneNumber</a>"},{"title":"String","link":"<a href=\"module-String.html\">String</a>"},{"title":"module:String.camelToSnakeCase","link":"<a href=\"module-String.html#.camelToSnakeCase\">module:String &rtrif; camelToSnakeCase</a>"},{"title":"module:String.capitalize","link":"<a href=\"module-String.html#.capitalize\">module:String &rtrif; capitalize</a>"},{"title":"module:String.concatenate","link":"<a href=\"module-String.html#.concatenate\">module:String &rtrif; concatenate</a>"},{"title":"module:String.decapitalize","link":"<a href=\"module-String.html#.decapitalize\">module:String &rtrif; decapitalize</a>"},{"title":"module:String.dropNCharacters","link":"<a href=\"module-String.html#.dropNCharacters\">module:String &rtrif; dropNCharacters</a>"},{"title":"module:String.getFirstWordFrom","link":"<a href=\"module-String.html#.getFirstWordFrom\">module:String &rtrif; getFirstWordFrom</a>"},{"title":"module:String.hyphensToCamelCase","link":"<a href=\"module-String.html#.hyphensToCamelCase\">module:String &rtrif; hyphensToCamelCase</a>"},{"title":"module:String.isBlank","link":"<a href=\"module-String.html#.isBlank\">module:String &rtrif; isBlank</a>"},{"title":"module:String.isString","link":"<a href=\"module-String.html#.isString\">module:String &rtrif; isString</a>"},{"title":"module:String.onlyNumbers","link":"<a href=\"module-String.html#.onlyNumbers\">module:String &rtrif; onlyNumbers</a>"},{"title":"module:String.removeNumbers","link":"<a href=\"module-String.html#.removeNumbers\">module:String &rtrif; removeNumbers</a>"},{"title":"module:String.repeat","link":"<a href=\"module-String.html#.repeat\">module:String &rtrif; repeat</a>"},{"title":"module:String.replaceSpacesWithDashes","link":"<a href=\"module-String.html#.replaceSpacesWithDashes\">module:String &rtrif; replaceSpacesWithDashes</a>"},{"title":"module:String.reverse","link":"<a href=\"module-String.html#.reverse\">module:String &rtrif; reverse</a>"},{"title":"module:String.snakeToCamelCase","link":"<a href=\"module-String.html#.snakeToCamelCase\">module:String &rtrif; snakeToCamelCase</a>"},{"title":"module:String.takeNCharacters","link":"<a href=\"module-String.html#.takeNCharacters\">module:String &rtrif; takeNCharacters</a>"},{"title":"module:String.takeSubstringUntil","link":"<a href=\"module-String.html#.takeSubstringUntil\">module:String &rtrif; takeSubstringUntil</a>"},{"title":"Validations","link":"<a href=\"module-Validations.html\">Validations</a>"},{"title":"module:Validations.isValidEmail","link":"<a href=\"module-Validations.html#.isValidEmail\">module:Validations &rtrif; isValidEmail</a>"}];
+        var options = 
+          setupSearch(list, options)
+      </script>
+    
+
+    
+
+    
+
+    
+    <script type="text/javascript">
+    var option = JSON.parse('{"option":{}}')
+      document.addEventListener("DOMContentLoaded", function () {
+        OverlayScrollbars(document.querySelectorAll('body'), option.option || {});
+      });
+    </script>
+    
+
+
+  </body>
+
+</html>

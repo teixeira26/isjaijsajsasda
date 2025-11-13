@@ -1,0 +1,15 @@
+@import 'imports';
+
+.parent-row {
+  @extend .text-no-weight, .bold;
+
+  background-color: $white;
+  color: $mini-shaft;
+}
+
+.child-row {
+  @extend .text-no-weight, .regular;
+
+  background-color: $aqua-haze;
+  color: $mini-shaft;
+}

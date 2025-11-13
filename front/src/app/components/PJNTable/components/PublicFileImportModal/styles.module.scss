@@ -1,0 +1,135 @@
+@import 'imports';
+
+$default-height: 55px;
+$bigger-height: 56px;
+
+.modal-container {
+  @extend .p-left-6, .p-right-6;
+  overflow: visible;
+  max-width: 1020px;
+  border-top: 5px solid $blue-chill;
+}
+
+.container {
+  @extend .column, .middle, .p-bottom-5, .p-top-6;
+}
+
+.modal-title {
+  @extend .text-center, .larger-title, .bold, .m-bottom-10, .barlow-font-family;
+
+  color: $tuna;
+}
+
+.form-container {
+  @extend .row, .middle;
+}
+
+.number-container {
+  @extend .default-container, .m-right-1;
+}
+
+.separator {
+  @extend .title-2-no-weight, .regular, .m-right-1;
+
+  height: $bigger-height;
+  color: $charade;
+}
+
+.year-and-jurisdiction-container {
+  @extend .default-container, .m-right-3;
+}
+
+.jurisdiction-select-container {
+  height: 54px;
+}
+
+.label {
+  @extend %appear;
+  color: $trout;
+  font-size: 14px !important;
+}
+
+.search-button {
+  @extend .secondary-button;
+
+  margin-bottom: 33px;
+  height: $bigger-height;
+}
+
+.result-container {
+  @extend .m-bottom-5, .column, .full-width;
+
+  padding: 15px;
+  border: 2px solid $ghost;
+  border-radius: 12px;
+  min-height: 112px;
+}
+
+.badges-container {
+  @extend .row, .m-bottom-2;
+}
+
+.badge {
+  @extend .m-right-3;
+
+  padding: 0;
+}
+
+.cover {
+  @extend .title-2-no-weight, .bold, .m-bottom-2;
+
+  color: $charade;
+}
+
+.last-action {
+  @extend .row;
+
+  color: $mini-shaft;
+}
+
+.last-action-text {
+  @extend .m-right-1, .bold;
+
+  color: $mini-shaft;
+}
+
+.bottom-container {
+  @extend .column, .end;
+}
+
+.other-file-result-container {
+  @extend .result-container, .row, .middle, .center;
+
+  padding: 32px 0;
+}
+
+.center-text-container {
+  @extend .column, .p-top-2, .p-bottom-2;
+}
+
+.top-text {
+  @extend .bold, .m-bottom-2;
+
+  font-size: 20px;
+  color: $charade;
+}
+
+.bottom-text {
+  @extend .bold, .large-text-no-weight;
+
+  color: $mini-shaft;
+}
+
+.file-ok-icon {
+  @extend .m-right-2;
+
+  width: 74px;
+  height: 79px;
+}
+
+.file-not-found-icon {
+  @extend .m-right-2;
+
+  width: 91px;
+  height: 97px;
+}

@@ -1,0 +1,6 @@
+@import 'imports';
+
+.full-screen {
+    @extend .full-width;
+    height: 100vh;
+}

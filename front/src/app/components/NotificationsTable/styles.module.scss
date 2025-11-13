@@ -1,0 +1,24 @@
+@import 'imports';
+
+.notifications-table {
+  margin: auto;
+  min-width: 850px;
+  width: 85%;
+}
+
+.notification-row {
+  grid-template-columns: 70px 230px 170px minmax(300px, 1fr) 70px;
+}
+
+.date-header {
+  white-space: nowrap;
+}
+
+.table-header {
+  background-color: $niagara;
+}
+
+.date-picker-container {
+  background-color: $white;
+  border-radius: 8px;
+}

@@ -1,0 +1,21 @@
+@import 'imports';
+
+.container {
+  @extend .full-width, .row, .center, .middle;
+  min-height: 124px;
+  box-shadow: 0px 4px 10px rgba($black, 0.1);
+}
+
+.button-container {
+  margin: 0 12px;
+}
+
+.evidence-opening-button {
+  @extend .secondary-button, .button-container;
+  width: 300px;
+}
+
+.generate-report-button {
+  @extend .secondary-button, .button-container;
+  width: 317px;
+}

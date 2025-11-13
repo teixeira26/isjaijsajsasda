@@ -1,0 +1,28 @@
+@import 'imports';
+
+$menu-open: 292px;
+$menu-close: 80px;
+
+.container {
+  @extend .full-width;
+  height: 100vh;
+  background-color: $white;
+  @include lg {
+    min-height: 100vh;
+  }
+}
+
+.with-overflow {
+  height: auto
+}
+
+.content-container {
+  @extend .full-width, .full-height, .column;
+  min-height: 100vh;
+}
+
+
+.with-menu {
+  margin-left: $menu-close;
+  width: calc(100% - $menu-close);
+}

@@ -1,0 +1,51 @@
+@import 'imports';
+
+$profile-pic: 120px;
+
+.container {
+  @extend .column, .center, .middle, .m-bottom-3;
+  height: 155px;
+}
+
+.profile-pic {
+  width: $profile-pic;
+  height: $profile-pic;
+
+  border-radius: 50%;
+  background-color: $light-gray;
+
+  &.editable {
+    cursor: pointer;
+
+    &:hover {
+      filter: brightness(0.9);
+    }
+  }
+}
+
+
+$edition-cotainer-size: 35px;
+$edition-icon-size: 20px;
+
+.edit-icon-container {
+  @extend .center-child;
+
+  position: relative;
+  bottom: 16%;
+  left: 35%;
+
+  width: $edition-cotainer-size;
+  height: $edition-cotainer-size;
+  border-radius: $edition-cotainer-size;
+
+  background-color: $blue-chill;
+
+  &:hover {
+    background-color: $blumine;
+  }
+}
+
+.edit-icon {
+  width: $edition-icon-size;
+  height: $edition-icon-size;
+}

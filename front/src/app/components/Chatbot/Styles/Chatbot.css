@@ -1,0 +1,375 @@
+/* Importar fuentes */
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+* {
+  font-family: 'Nunito Sans', sans-serif;
+  box-sizing: border-box; /* Asegurarse de que el box-sizing sea consistente */
+}
+
+/* Contenedor principal del chatbot */
+.chatbot-container {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 380px;
+  height: 544px; /* Esta altura total es crucial */
+  z-index: 1000;
+  /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15); */ /* Prueba con esta sombra más suave */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* O vuelve a la original si no ayudó con el borde */
+  border-radius: 10px;
+  overflow: hidden; /* Muy importante para recortar */
+  background-color: #fff;
+
+  transform: translateY(200px) translateX(100px) scale(0.5);
+  opacity: 0;
+  visibility: hidden;
+  transition: transform 0.4s ease-out, opacity 0.4s ease-out,
+    visibility 0.4s ease-out;
+  transform-origin: bottom right;
+}
+
+/* Estado cuando el chatbot está abierto */
+.chatbot-container.is-open {
+  transform: translateY(0) translateX(0) scale(1); /* Posición final: normal */
+  opacity: 1; /* Totalmente visible */
+  visibility: visible; /* Visible para interacción */
+}
+
+.react-chatbot-kit-chat-header {
+  /* No debería necesitar muchas reglas aquí si CustomHeader lo maneja bien */
+  border-radius: 10px 10px 0 0; /* Asegura que las esquinas superiores sean redondeadas por si acaso */
+}
+
+/* Ocultar el título por defecto de react-chatbot-kit para usar CustomHeader */
+.react-chatbot-kit-chat-header span {
+  display: none;
+}
+.react-chatbot-kit-chat-btn-send-icon {
+  display: none;
+}
+/* Cuerpo del chat (donde aparecen los mensajes) */
+.react-chatbot-kit-chat-body {
+  background-color: #fafafb;
+  height: calc(
+    100% - 64px - 70px
+  ); /* Esto debería ser 410px si el padre es 544px */
+  overflow-y: auto;
+  padding: 15px 10px;
+  /* position: relative; */ /* Puedes quitar esto si no ayuda, el z-index es más importante para superposición */
+  z-index: 1; /* Asegura que el cuerpo del chat esté por debajo del input */
+}
+
+/* Contenedor general de cada mensaje (incluye burbuja y timestamp) */
+/* Este contenedor es clave para la alineación izquierda/derecha */
+.react-chatbot-kit-chat-message-container {
+  display: flex;
+  flex-direction: column; /* Apila el mensaje y el timestamp */
+  /* align-items: flex-start; */ /* Esto lo manejaremos en las clases específicas de bot/user */
+  margin-bottom: 30px; /* Espacio entre contenedores de mensajes */
+  width: 100%; /* Ocupa todo el ancho disponible para el alineamiento */
+}
+
+/* Ocultar el avatar del bot (la 'B' o cualquier otro avatar de bot) */
+.react-chatbot-kit-chat-bot-avatar {
+  display: none; /* Oculta el avatar del bot */
+}
+
+/* Estilos para el texto del timestamp */
+/* Estos se sobrescribirán en CustomMessage.jsx para mayor control */
+.react-chatbot-kit-chat-message-time {
+  /* display: none; */ /* Los controlaremos directamente en CustomMessage.jsx */
+}
+
+/* --- CAMBIOS CLAVE PARA LAS BURBUJAS DE MENSAJE Y LAS COLAS --- */
+
+/* Mensajes del bot */
+.react-chatbot-kit-chat-bot-message {
+  border: none;
+  border-radius: 0 20px 20px 20px;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 0px 5px 4px;
+  color: #374151;
+  padding: 12px 20px;
+  background-color: white;
+  width: 284.5px;
+}
+
+/* Cola para mensajes del bot */
+.react-chatbot-kit-chat-bot-message::before {
+  content: '';
+  position: absolute;
+  top: 0; /* Empieza en la parte superior de la burbuja */
+  left: -8px; /* Ajusta este valor si la cola no se conecta bien con la burbuja */
+  width: 0;
+  height: 0;
+  border-top: 8px solid #ffffff; /* Color de la burbuja del bot */
+  border-right: 8px solid #ffffff; /* Color de la burbuja del bot */
+  border-bottom: 8px solid transparent;
+  border-left: 8px solid transparent;
+  transform: rotate(45deg); /* Gira para formar el triángulo */
+  z-index: 1; /* Asegura que la cola esté por encima del fondo del chat */
+  /* Si la cola se ve mal, prueba con border-top-color, border-right-color */
+  /* border-color: #ffffff transparent transparent transparent; */
+  /* transform: rotate(45deg) translate(-50%, -50%); /* Si necesitas un ajuste más fino */
+}
+
+/* Mensajes del usuario */
+.react-chatbot-kit-chat-user-message {
+  position: relative; /* CRÍTICO para posicionar la cola */
+  width: fit-content;
+  max-width: 70%;
+  box-shadow: none; /* Asegura que no haya sombras por defecto */
+  border-radius: 16px 0 16px 16px; /* ESQUINA SUPERIOR DERECHA RECTA */
+  margin-right: 10px; /* Margen desde el borde derecho */
+  padding: 10px 15px;
+  background-color: #117f8d; /* Fondo teal para mensajes del usuario */
+  color: #fff; /* Texto blanco para mensajes del usuario */
+  font-size: 14px;
+  font-weight: 400;
+  text-align: left;
+  line-height: 1.4;
+}
+
+/* CAMBIO CLAVE: Mensaje de la burbuja del usuario */
+.react-chatbot-kit-chat-user-message {
+  position: relative; /* Para posicionar la cola */
+  width: fit-content;
+  max-width: 70%;
+  box-shadow: none;
+  border-radius: 16px 0 16px 16px; /* Superior derecha recta, resto redondeadas (ajusté a 16px) */
+  margin-right: 10px; /* Margen desde el borde derecho */
+  padding: 10px 15px; /* Ajustado el padding */
+  background-color: #117f8d; /* Fondo teal para mensajes del usuario */
+  color: #fff; /* Texto blanco para mensajes del usuario */
+  font-size: 14px;
+  font-weight: 400;
+  text-align: left; /* El texto dentro de la burbuja sigue siendo left */
+  line-height: 1.4; /* Mejora la legibilidad */
+}
+
+/* Cola para mensajes del usuario */
+.react-chatbot-kit-chat-user-message::before {
+  content: '';
+  position: absolute;
+  top: 0; /* Empieza en la parte superior de la burbuja */
+  right: -8px; /* Ajusta este valor si la cola no se conecta bien con la burbuja */
+  width: 0;
+  height: 0;
+  border-top: 8px solid #117f8d; /* Color de la burbuja del usuario */
+  border-left: 8px solid #117f8d; /* Color de la burbuja del usuario */
+  border-bottom: 8px solid transparent;
+  border-right: 8px solid transparent;
+  transform: rotate(-45deg); /* Gira para formar el triángulo */
+  z-index: 1; /* Asegura que la cola esté por encima del fondo del chat */
+  /* Si la cola se ve mal, prueba con border-top-color, border-left-color */
+  /* border-color: #117F8D transparent transparent transparent; */
+  /* transform: rotate(-45deg) translate(50%, -50%); /* Si necesitas un ajuste más fino */
+}
+
+/* Contenedor del input */
+.react-chatbot-kit-chat-input-container {
+  background-color: #fff;
+  border-top: 2px solid #e9ebee;
+  height: 70px; /* Altura fija del input container */
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  /* position: relative; */ /* Puedes quitar esto si no ayuda */
+  z-index: 2; /* Mayor z-index para que esté por encima del cuerpo del chat */
+}
+
+/* Input de texto */
+.react-chatbot-kit-chat-input {
+  border: 1px solid #cdd1d7; /* Borde más sutil */
+  border-radius: 20px; /* Más redondeado como en la imagen */
+  font-size: 14px;
+  height: 42px; /* Ajusta si es necesario */
+  width: calc(100% - 50px);
+  padding: 10px 15px; /* Más padding interno */
+  color: #374151;
+  opacity: 1;
+  margin-top: 0; /* Elimina el margen superior si lo tienes */
+  flex-grow: 1;
+}
+
+.react-chatbot-kit-chat-input::placeholder {
+  color: #a0a6b1; /* Un gris un poco más oscuro para el placeholder */
+  font-size: 14px; /* Un poco más grande el placeholder */
+}
+
+/* Botón de enviar */
+.react-chatbot-kit-chat-btn-send {
+  background-color: #117f8d !important;
+  background-image: url('../SvgsAndImages/send-icon.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 28px;
+  padding: 0;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  margin-left: 8px;
+  border: none;
+  cursor: pointer;
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+.react-chatbot-kit-chat-bot-message-container div {
+  margin-left: 0;
+}
+
+/* Estilos para el scrollbar (Webkit browsers como Chrome, Safari) */
+.react-chatbot-kit-chat-body::-webkit-scrollbar {
+  width: 8px; /* Más delgado */
+}
+
+.react-chatbot-kit-chat-body::-webkit-scrollbar-track {
+  background: transparent; /* Fondo transparente */
+}
+
+.react-chatbot-kit-chat-body::-webkit-scrollbar-thumb {
+  background-color: #d1d5db; /* Gris más claro */
+  border-radius: 20px;
+  border: 2px solid transparent; /* Bordes transparentes para que el scrollbar no se vea tan grueso */
+}
+
+/* Estilos para el input scrollbar si fuera un textarea */
+.react-chatbot-kit-chat-input::-webkit-scrollbar,
+.react-chatbot-kit-chat-input-container textarea::-webkit-scrollbar {
+  width: 8px;
+}
+
+.react-chatbot-kit-chat-input::-webkit-scrollbar-track,
+.react-chatbot-kit-chat-input-container textarea::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.react-chatbot-kit-chat-input::-webkit-scrollbar-thumb,
+.react-chatbot-kit-chat-input-container textarea::-webkit-scrollbar-thumb {
+  background-color: #d1d5db;
+  border-radius: 20px;
+  border: 2px solid transparent;
+}
+
+.react-chatbot-kit-chat-input::-webkit-scrollbar-thumb:hover,
+.react-chatbot-kit-chat-input-container textarea::-webkit-scrollbar-thumb:hover,
+.react-chatbot-kit-chat-body::-webkit-scrollbar-thumb:hover {
+  background-color: #b0b5bd;
+  cursor: auto;
+}
+
+/* Estilos para tus WelcomeOptions (botones de opciones) */
+/* Estos estilos controlan los botones que aparecen como opciones de respuesta del bot */
+.welcome-options {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Alinea los botones a la izquierda */
+  padding: 0 15px; /* Ajusta el padding para que no se pegue al borde */
+  margin-top: 15px; /* Espacio encima de los botones */
+  margin-bottom: 5px; /* Menos espacio debajo, ya que el mensaje de bot tiene su propio margin-bottom */
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.welcome-options button,
+.welcome-option-button {
+  /* CAMBIO CLAVE: Estilo de burbuja para las opciones */
+  background-color: white; /* Fondo blanco */
+  border: 1.5px solid #117f8d;
+  border-radius: 8px;
+  color: #117f8d;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 15px;
+  margin-left: 10px;
+  text-align: right;
+  transition: all 0.2s ease;
+  min-width: 200px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.welcome-options button:hover,
+.welcome-option-button:hover {
+  background-color: #117f8d; /* Fondo teal al hacer hover */
+  color: white; /* Texto blanco al hacer hover */
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Estilos para el botón flotante de abrir/cerrar chatbot */
+.chatbot-toggle-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #117f8d !important; /* Fondo teal para el círculo */
+  border: none;
+  border-radius: 50%; /* Esto lo hace circular */
+  width: 60px;
+  height: 60px;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 1001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* Sombra más pronunciada */
+  transition: transform 0.3s ease, opacity 0.3s ease, visibility 0.3s ease; /* Añade transición */
+}
+
+/* Cuando el chatbot está abierto, queremos ocultar el botón flotante con una transición */
+.chatbot-toggle-button.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none; /* Para que no sea cliqueable aunque sea transparente */
+  transform: scale(0.8); /* Pequeña escala al desaparecer */
+}
+
+.chatbot-toggle-button img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* Si tu icono de chat es negro, usa un filtro para hacerlo blanco */
+  filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(100%)
+    contrast(100%);
+}
+
+.chatbot-wrapper {
+  width: 100%;
+  height: 100%;
+}
+
+.react-chatbot-kit-chat-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 568px) {
+  .chatbot-container {
+    border-radius: 0; /* En móviles, generalmente no hay bordes redondeados */
+    width: 100%;
+    height: 100vh;
+    bottom: 0;
+    right: 0;
+    max-height: unset;
+  }
+
+  .react-chatbot-kit-chat-header {
+    border-radius: 0;
+  }
+
+  .react-chatbot-kit-chat-body {
+    height: calc(100vh - 64px - 70px);
+  }
+
+  /* AÑADE ESTO para el modo responsive */
+  .react-chatbot-kit-chat-input-container {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+}

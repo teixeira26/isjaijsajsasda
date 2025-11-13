@@ -1,0 +1,30 @@
+@import "imports";
+
+.inner-container {
+  @extend .row, .middle;
+  width: 256px;
+  padding: 12px 10px;
+  overflow: hidden;
+}
+
+.icon {
+  @extend .m-right-2;
+}
+
+.label {
+  @extend .subtitle;
+}
+
+.date {
+  @extend .title;
+}
+
+.divider {
+  @extend .full-width;
+  border-bottom: 1px solid $mobster;
+}
+
+.hidden {
+  display: none;
+  opacity: 0;
+}

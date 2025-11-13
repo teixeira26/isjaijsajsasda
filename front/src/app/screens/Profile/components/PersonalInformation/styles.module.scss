@@ -1,0 +1,30 @@
+@import 'imports';
+
+.container {
+  @extend .row, .start, .m-bottom-10;
+}
+
+.information-title {
+  @extend .medium-text-no-weight, .bold, .row, .middle;
+  color: $charade;
+
+  height: 36px;
+  margin-right: 90px;
+}
+
+.information-container {
+  @extend .column;
+}
+
+.editable-information {
+  @extend .row, .middle, .space-between;
+  margin-bottom: 24px;
+
+  width: 368px;
+}
+
+.information {
+  @extend .regular, .title-2-no-weight;
+
+  color: $charade;
+}

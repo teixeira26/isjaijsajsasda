@@ -1,0 +1,66 @@
+@import 'imports';
+$close-icon-size: 24px;
+
+.modal {
+  position: absolute;
+  top: 50px;
+  max-width: 450px;
+
+  border: none;
+  border-radius: $default-border-radius;
+
+  @include lg {
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+  }
+}
+
+.overlay {
+  overflow-y: auto;
+}
+
+.close-icon-container {
+  @extend .full-width,
+  .column,
+  .end;
+
+  padding: 10px;
+}
+
+.close-icon {
+  @extend .m-bottom-3;
+
+  width: $close-icon-size;
+  height: $close-icon-size;
+  margin-left: auto;
+
+  cursor: pointer;
+}
+
+.cropper-container {
+  @extend .full-width,
+  .full-height;
+
+@include lg {
+    position: relative;
+
+    height: fit-content;
+  }
+}
+
+.buttons-container {
+  @extend .full-width,
+  .full-height,
+  .m-top-4,
+  .m-bottom-5,
+  .row,
+  .space-around;
+
+@include lg {
+    position: fixed;
+    bottom: 20px;
+
+    height: 50px;
+  }
+}

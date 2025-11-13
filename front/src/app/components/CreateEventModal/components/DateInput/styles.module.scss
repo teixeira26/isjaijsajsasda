@@ -1,0 +1,44 @@
+@import 'imports';
+
+$spacing: 20px;
+$border-radius: 6px;
+
+.container {
+  @include space-between-components(0px, $spacing);
+  @extend .full-width, .row;
+  padding: 20px;
+  padding-right: 0;
+  margin-bottom: 32px;
+
+  &:hover {
+    background-color: $athens-gray;
+    border-radius: $border-radius;
+  }
+}
+
+.inner-container {
+  background-color: $white;
+  box-shadow: 4px 4px 10px rgba($black, 0.1);
+  border-radius: $border-radius;
+}
+
+.divider {
+  @extend .full-height;
+  position: relative;
+  width: 20px;
+  margin: {
+    right: 0;
+    left: calc($spacing * -1);
+  }
+
+  &::after {
+    position: absolute;
+    content: '';
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 2px;
+    width: 5px;
+    background-color: $black;
+  }
+}

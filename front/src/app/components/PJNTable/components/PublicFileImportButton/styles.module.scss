@@ -1,0 +1,42 @@
+@import "imports";
+
+.container {
+  position: relative;
+}
+
+.import-button {
+  @extend .primary-button, .p-left-3, .p-right-3, .p-top-1, .p-bottom-1, .barlow-font-family;
+  width: 320px;
+}
+
+.tooltip-container {
+  @extend .row, .top, .center;
+  padding: 12px;
+  margin: 0;
+  background: $charade;
+  border-radius: 4px;
+  width: 311px;
+  height: 84px;
+
+  position: absolute;
+  inset: 0;
+  top: -92px;
+}
+
+.tooltip-container::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: $charade transparent transparent transparent;
+}
+
+.tooltip-text {
+  @extend .bold, .smaller-text;
+  line-height: 20px;
+
+  color: $white;
+}

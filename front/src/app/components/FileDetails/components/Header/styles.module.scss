@@ -1,0 +1,30 @@
+@import "imports";
+
+$icon-size: 25px;
+
+.container {
+  @extend .row, .middle;
+
+  margin: 24px 0;
+}
+
+.page-title {
+  @extend .row, .bold, .barlow-font-family, .text-decoration;
+  font-size: 24px;
+  line-height: 32px;
+
+  color: $gray;
+
+  &::after {
+    bottom: -4px;
+    height: 3px;
+    width: 42px;
+  }
+}
+
+.number {
+  @extend .barlow-font-family;
+  margin-left: 4px;
+
+  color: $charade;
+}

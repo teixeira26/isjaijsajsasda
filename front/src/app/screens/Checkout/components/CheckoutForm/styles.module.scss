@@ -1,0 +1,20 @@
+@import 'imports';
+
+.container {
+	@extend .full-height, .column, .start;
+	gap: 28px;
+	padding: 25px 91px;
+}
+
+.data-container {
+  @extend .row, .center, .top;
+	gap: 16px;
+}
+
+.form-container {
+  @extend .row, .center, .middle;
+	width: 684px;
+	height: 544px;
+	background-color: $white;
+	border-radius: 8px;
+}

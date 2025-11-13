@@ -1,0 +1,22 @@
+@import 'imports';
+
+.contact-field-container {
+    @extend .row, .start, .middle, .m-bottom-4, .full-width;
+}
+
+.contact-field-data {
+    @extend .ellipsis;
+    padding: 5px;
+}
+
+.contact-field-data-container {
+    @extend .m-left-3, .m-right-3;
+    border-radius: 7px;
+    overflow: hidden;
+    width: 80%;
+    background: rgba($zerf-violet, 0.15);
+}
+
+.is-copying {
+    color: $zerf-violet;
+}

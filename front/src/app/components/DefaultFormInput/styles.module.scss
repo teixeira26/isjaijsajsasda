@@ -1,0 +1,37 @@
+@import 'imports';
+
+.container {
+  position: relative;
+}
+
+.login-button {
+  width: 500px;
+  height: 40px;
+  border-radius: 10px;
+  background: $azure;
+}
+
+.login-button-text {
+  font-size: 15px;
+  line-height: 19px;
+  color: $white;
+}
+
+.forgot-password {
+  font-size: 12px;
+  line-height: 15px;
+  padding-left: 10px;
+  color: $azure;
+}
+
+.input-content {
+  @extend .column,
+  .bottom,
+  .start,
+  .full-width,
+  .full-height;
+}
+
+.input-container {
+  @extend .m-top-1, .input-container-border;
+}  

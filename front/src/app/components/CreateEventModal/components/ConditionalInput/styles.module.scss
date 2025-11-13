@@ -1,0 +1,16 @@
+@import 'imports';
+
+.input-button {
+  display: inline-flex;
+  align-items: center;
+
+  & svg {
+    @extend .m-right-1;
+  }
+
+  & span {
+    @extend .title;
+    color: $blue-chill;
+    cursor: pointer;
+  }
+}

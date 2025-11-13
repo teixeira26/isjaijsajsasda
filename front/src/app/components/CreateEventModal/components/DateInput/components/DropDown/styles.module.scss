@@ -1,0 +1,32 @@
+@import 'imports';
+
+.container {
+  position: relative;
+}
+
+.drop-down-container {
+  z-index: 10;
+  position: absolute;
+  top: 100%;
+  left: 0;
+}
+
+.label-container {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.icon {
+  @extend .m-right-2;
+}
+
+.label {
+  @extend .title-2-no-weight;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+    color: $blue-chill
+  }
+}

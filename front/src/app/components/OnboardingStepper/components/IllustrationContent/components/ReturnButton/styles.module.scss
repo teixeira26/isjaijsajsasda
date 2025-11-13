@@ -1,0 +1,8 @@
+@import 'imports';
+$distance-from-icon-to-border: 15px;
+
+.return-icon {
+    position: absolute;
+    top: $distance-from-icon-to-border;
+    left: $distance-from-icon-to-border;
+}

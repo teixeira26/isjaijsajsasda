@@ -1,0 +1,92 @@
+@import 'variables/breakpoints';
+
+@import 'animations';
+
+@import 'layout';
+
+@import 'margins';
+
+@import 'components';
+
+@import 'variables/variables';
+
+@import 'inputs';
+
+@import 'fonts';
+
+@import 'coreSettings';
+
+@import './day-picker.scss';
+
+@import './reactBigCalendar.scss';
+
+@import './reactToastify.scss';
+
+@import url('https://fonts.googleapis.com/css?family=Barlow:100,200,300,400,500,600,700,800,900,bi');
+
+@import url('https://fonts.googleapis.com/css?family=Nunito+Sans:100,200,300,400,500,600,700,800,900,bi');
+
+* {
+  box-sizing: border-box;
+  font-family: 'Nunito Sans', sans-serif;
+  margin: 0;
+  padding: 0;
+
+  &:focus {
+    outline: none;
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+label,
+input,
+a,
+button,
+select,
+textarea {
+  color: inherit;
+  display: block;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+input,
+select,
+textarea,
+button {
+  border: 0;
+  border-radius: 0;
+}
+
+button {
+  background: transparent;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+.anchor {
+  position: relative;
+}
+
+table, tbody, tfoot, thead, tr, th, td {
+  border: none;
+  border-collapse: collapse;
+  outline: none;
+  background: transparent;
+}

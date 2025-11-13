@@ -1,0 +1,30 @@
+@import 'imports';
+
+$image-size: 12px;
+
+.container {
+  @extend .row, .middle, .start;
+  margin-bottom: 2px;
+}
+
+.reset {
+  width: $image-size;
+  height: $image-size;
+
+  margin-right: 4px;
+}
+
+.title-text {
+  @extend .bold, .small-text-no-weight;
+
+  color: $gray;
+  font-style: italic;
+  margin-right: 4px;
+}
+
+.last-update {
+  @extend .regular, .small-text-no-weight;
+
+  color: $gray;
+  font-style: italic;
+}

@@ -1,0 +1,99 @@
+@use 'sass:math';
+@import 'imports';
+
+$container-size: 20px;
+$checkmark-size: math.div($container-size, 2.1);
+$checkmark-position: math.div($checkmark-size, 2);
+$mouse-over-bg-color: $light-gray;
+$checked-bg-color: $white;
+$bg-color: $white;
+$checkmark-color: $ubuntu-black;
+
+.container {
+  @extend .row, .middle;
+  padding: 12px 0;
+  gap: 10px;
+  position: relative;
+  width: max-content;
+}
+
+.container input {
+  position: absolute;
+  opacity: 0;
+}
+
+.checkmark {
+  position: inherit;
+  display: flex;
+  align-items: center;
+  height: $container-size;
+  width: $container-size;
+  background-color: $checked-bg-color;
+  border-radius: 50%;
+  transition: all $transition-duration ease-out;
+  border: 2px solid $checkmark-color;
+}
+
+.checkmark-error {
+  border: 2px solid $red-error;
+}
+
+.container:hover {
+  cursor: pointer;
+}
+
+.container:hover input:disabled ~ .checkmark {
+  background-color: $checked-bg-color;
+}
+
+.container input:checked ~ .checkmark {
+  background-color: $bg-color;
+}
+
+.container input:disabled ~ .checkmark{
+  opacity: 0.5;
+  border: 2px solid $mouse-over-bg-color;
+}
+
+.checkmark:after {
+  content: "";
+  transition: all $transition-duration ease-out;
+  position: absolute;
+  display: none;
+}
+
+.container input:checked ~ .checkmark:after {
+  display: block;
+}
+
+.container .checkmark:after {
+	width: $checkmark-size;
+  height: $checkmark-size;
+  top: 50%;
+  left: 50%;
+  transform: translate(-52%, -50%);
+	border-radius: 50%;
+	background: $checkmark-color;
+}
+
+.label {
+  @extend .title-2-no-weight, .regular;
+  cursor: pointer;
+  color: $mini-shaft;
+}
+
+.label-error {
+  color: $red-error !important;
+}
+
+.description {
+  @extend .subtitle-2-no-weight, .regular, .m-top-1;
+  max-width: 300px;
+  color: $gray;
+}
+
+.icon {
+  $icon-size: 20px;
+  width: $icon-size;
+  height: $icon-size;
+}

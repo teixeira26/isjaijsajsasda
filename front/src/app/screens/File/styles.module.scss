@@ -1,0 +1,11 @@
+@import 'imports';
+
+.container {
+  @extend .full-width;
+  min-width: 700px;
+  background-color: $white;
+}
+
+.inner-container {
+  margin: 24px 52px 36px;
+}

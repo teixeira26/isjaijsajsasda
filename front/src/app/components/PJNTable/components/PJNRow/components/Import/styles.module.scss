@@ -1,0 +1,30 @@
+@import 'imports';
+
+$icon-size: 26px;
+$smaller-icon-size: 19px;
+
+.error-container {
+  top: -73px;
+  left: -218px;
+}
+
+.icon {
+  width: $icon-size;
+  height: $icon-size;
+}
+
+.clock-icon {
+  width: $smaller-icon-size;
+  height: $smaller-icon-size;
+}
+
+.success {
+  @extend .row, .start;
+}
+
+.loading {
+  @extend .row, .start;
+
+  position: relative;
+  left: -10px;
+}

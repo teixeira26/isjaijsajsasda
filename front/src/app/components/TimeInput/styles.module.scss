@@ -1,0 +1,32 @@
+@import 'imports';
+
+$font-color: $oxford-blue;
+
+.container {
+  @extend .row, .middle;
+  padding: 20px;
+  height: 70px;
+}
+
+.decoration {
+  @extend .bold, .m-left-2, .m-right-2;
+  font-size: 30px;
+  color: $font-color;
+}
+
+.time-format {
+  @extend .title, .m-left-3;
+  color: $font-color;
+}
+
+.time-input {
+  @extend .bold;
+  width: 60px;
+  aspect-ratio: 1 / 1;
+
+  border: 1px solid $gray;
+  border-radius: 8px;
+  font-size: 26px;
+  text-align: center;
+  color: $black-100;
+}

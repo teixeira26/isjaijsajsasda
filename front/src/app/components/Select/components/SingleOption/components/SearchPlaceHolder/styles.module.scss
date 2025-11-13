@@ -1,0 +1,21 @@
+@import 'imports';
+
+.container {
+  @extend .full-width, .row, .middle;
+}
+
+.search-input {
+  @include max-lines(1);
+  @extend .full-width, .m-right-2, .m-left-2;
+  background-color: $transparent;
+
+  &::placeholder {
+    color: rgba($gray, .5);
+  }
+}
+
+.icon {
+  $icon-size: 17px;
+  width: $icon-size;
+  height: $icon-size;
+}

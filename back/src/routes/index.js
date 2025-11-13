@@ -1,0 +1,35 @@
+import createProxyRoutes from '#routes/proxy.js';
+import createTaskRoutes from '#routes/tasks.js';
+import createSubscriptionsRoutes from '#routes/subscriptions.js';
+import createPjnRoutes from '#routes/pjn.js';
+import createFilesRoutes from '#routes/files.js';
+import createMeRoutes from '#routes/me.js';
+import createSettingsRoutes from '#routes/settings.js';
+import createUsersRoutes from '#routes/users.js';
+import createPublicPjnRoutes from '#routes/publicPjn.js';
+import createLegalCasesRoutes from '#routes/legalCases.js';
+import createNotificationsRoutes from '#routes/notifications.js';
+import createCredentialRoutes from '#routes/credentials.js';
+import createScraperHealthRoutes from '#routes/scraperHealth.js';
+import createWorkspaceRoutes from '#routes/workspaces.js';
+import createEmailRoutes from '#routes/email.js';
+import createChatRoutes from '#routes/chat.js';
+
+export default app => {
+  createFilesRoutes(app);
+  createUsersRoutes(app);
+  createSettingsRoutes(app);
+  createMeRoutes(app);
+  createLegalCasesRoutes(app);
+  createPjnRoutes(app);
+  createNotificationsRoutes(app);
+  createPublicPjnRoutes(app);
+  createCredentialRoutes(app);
+  createSubscriptionsRoutes(app);
+  createScraperHealthRoutes(app);
+  createWorkspaceRoutes(app);
+  createTaskRoutes(app);
+  createProxyRoutes(app);
+  createEmailRoutes(app);
+  createChatRoutes(app);
+};

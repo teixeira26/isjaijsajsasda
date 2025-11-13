@@ -1,0 +1,23 @@
+import { getOptionsFromArray } from '#models/select';
+import { EVIDENCE_STATUS } from '#constants/pjn/evidences';
+
+const I18N_RESOURCE = 'FileState';
+
+export const EXPERT_EVIDENCE_STATE_OPTIONS = getOptionsFromArray(I18N_RESOURCE, [
+  EVIDENCE_STATUS.IN_PROCESS,
+  EVIDENCE_STATUS.COMPLETED,
+  EVIDENCE_STATUS.CONTESTED
+]);
+
+// eslint-disable-next-line id-length
+export const INFORMATIVE_EVIDENCE_STATE_OPTIONS = getOptionsFromArray(I18N_RESOURCE, [
+  EVIDENCE_STATUS.IN_PROCESS,
+  EVIDENCE_STATUS.ANSWERED,
+  EVIDENCE_STATUS.REITERATED,
+  EVIDENCE_STATUS.CONTESTED
+]);
+
+export const EXTRA_EVIDENCE_STATE_OPTIONS = getOptionsFromArray(I18N_RESOURCE, [
+  EVIDENCE_STATUS.IN_PROCESS,
+  EVIDENCE_STATUS.FINALIZED
+]);

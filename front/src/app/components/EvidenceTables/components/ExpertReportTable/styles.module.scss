@@ -1,0 +1,26 @@
+@import 'imports';
+
+.table-body {
+  min-height: 400px;
+}
+
+.expert-report-row {
+  grid-template-columns: minmax(100px, 120px) minmax(100px, 120px) minmax(200px, 1fr) minmax(100px, 200px) 200px minmax(120px, 150px) minmax(100px, 120px) 70px;
+}
+
+.label {
+  @extend .text-center;
+}
+
+.expert-report-label {
+  @extend .label;
+  inline-size: min-content;
+}
+
+.expertise-objection-label {
+  width: 105px;
+}
+
+.expert-data-label {
+  width: 96px;
+}

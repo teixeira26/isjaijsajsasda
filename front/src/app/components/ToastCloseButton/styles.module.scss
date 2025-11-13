@@ -1,0 +1,13 @@
+@import 'imports';
+
+$icon-size: 24px;
+
+.container {
+  @extend .row, .middle;
+  padding-right: 12px;
+}
+
+.icon {
+  width: $icon-size;
+  height: $icon-size;
+}

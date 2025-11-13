@@ -1,0 +1,10 @@
+@import 'imports';
+
+.container {
+  padding: 38px 100px;
+  background-color: $porcelain;
+}
+
+.table-row {
+  grid-template-columns: repeat(3, 1fr);
+}

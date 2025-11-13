@@ -1,0 +1,32 @@
+@import 'imports';
+
+.container {
+  @extend .full-width;
+  position: relative;
+  border-radius: 6px;
+  border: 1px solid $gray;
+  padding: 16px;
+  
+  &:focus-within {
+    border-color: $ubuntu-black;
+    box-shadow: 0px 0px 5px rgba($input-shadow, 0.8);
+  }
+}
+
+.label {
+  @extend .p-left-1, .p-right-1;
+  position: absolute;
+  top: -9px;
+  left: 10px;
+  
+  font-size: 15px;
+  color: $ubuntu-black;
+  background-color: $white;
+}
+
+.text-area-input {
+  @extend .full-width;
+  line-height: 18px;
+  overflow: hidden;
+  resize: none;
+}

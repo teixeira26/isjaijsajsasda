@@ -1,0 +1,24 @@
+@import 'variables/colors';
+
+:root {
+  --toastify-toast-width: 440px;
+}
+
+$toast-icon-size: 40px; 
+
+.Toastify__toast--success {
+  --toastify-toast-background: #E1FCF4;
+  --toastify-color-light: #E1FCF4;
+  border: 1px solid $caribbean-green-2;
+  border-radius: 12px;
+}
+
+.Toastify__toast-icon {
+  width: $toast-icon-size;
+  height: $toast-icon-size;
+  margin-right: 16px;
+}
+
+.Toastify__toast-body {
+  padding: 12px;
+}

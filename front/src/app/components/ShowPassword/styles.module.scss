@@ -1,0 +1,9 @@
+$icon-size: 30px;
+
+.icon {
+  width: $icon-size;
+  height: $icon-size;
+
+  cursor: pointer;
+  z-index: 5;
+}

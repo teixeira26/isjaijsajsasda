@@ -1,0 +1,23 @@
+@import 'imports';
+
+.banner {
+  @extend .column,
+  .center,
+  .space-between,
+  .full-width;
+}
+
+.logo {
+  width: 242px;
+  margin-bottom: 28px;
+
+  @include sm {
+    width: 78vw;
+  }
+}
+
+.description {
+  @extend .regular, .subtitle-no-weight;
+  line-height: 24px;
+  color: $blumine;
+}

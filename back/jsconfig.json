@@ -1,0 +1,34 @@
+{
+    "compilerOptions": {
+        "baseUrl": ".",
+        "paths": {
+        "#logger": ["./src/logger.js"],
+        "#config/*": ["./src/config/*"],
+        "#models/*": ["./src/models/*"],
+        "#constants/*": ["./src/constants/*"],
+        "#controllers/*": ["./src/controllers/*"],
+        "#errors/*": ["./src/errors/*"],
+        "#interactors/*": ["./src/interactors/*"],
+        "#mailers/*": ["./src/mailers/*"],
+        "#mappers/*": ["./src/mappers/*"],
+        "#middlewares/*": ["./src/middlewares/*"],
+        "#routes/*": ["./src/routes/*"],
+        "#schemas/*": ["./src/schemas/*"],
+        "#serializers/*": ["./src/serializers/*"],
+        "#services/*": ["./src/services/*"],
+        "#translations/*": ["./src/translations/*"],
+        "#utils/*": ["./src/utils/*"],
+        "#validations/*": ["./src/validations/*"],
+        "#helpers/*": ["./src/helpers/*"],
+        "#regex/*": ["./src/regex/*"],
+        "#scrapers/*": ["./src/scrapers/*"],
+        "#selectors/*": ["./src/selectors/*"]
+        },
+    "target": "es6",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "allowSyntheticDefaultImports": true,
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", ".history"]
+}

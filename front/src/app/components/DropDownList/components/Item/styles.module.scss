@@ -1,0 +1,32 @@
+@import 'imports';
+
+$icon-size: 20px;
+
+.option-container {
+  @extend .row, .middle, .start, .p-top-1, .p-bottom-1;
+  position: relative;
+  height: 46px;
+  border-bottom: 0.5px solid $clear-silver;
+}
+
+.last-option-container {
+  border: none;
+}
+
+.option {
+  @extend .full-width, .full-height, .row, .middle, .start, .p-left-2;
+  cursor: pointer;
+  &:hover {
+    background-color: $french-pass;
+  }
+}
+
+.label {
+  @extend .subtitle-2-no-weight, .regular;
+}
+
+.icon {
+  @extend .m-right-2;
+  width: $icon-size;
+  height: $icon-size;
+}

@@ -1,0 +1,13 @@
+@import 'imports';
+
+.container {
+  position: absolute;
+  content: '';
+  z-index: 5;
+
+  min-width: 216px;
+  border-radius: 6px;
+  background-color: $white;
+  box-shadow: 4px 4px 22px rgba($black, 0.25);
+  overflow: hidden;
+}

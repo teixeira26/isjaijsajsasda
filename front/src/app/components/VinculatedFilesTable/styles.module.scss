@@ -1,0 +1,13 @@
+@import 'imports';
+
+.vinculated-files-row {
+  grid-template-columns: minmax(150px, 200px) minmax(200px, .6fr) minmax(200px, 1fr) minmax(120px, 170px) 150px 80px;
+}
+
+.table-body {
+  min-height: 230px;
+}
+
+.last-action {
+  inline-size: min-content;
+}

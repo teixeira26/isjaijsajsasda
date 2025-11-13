@@ -1,0 +1,76 @@
+@import 'imports';
+
+$header-height: 72px;
+$row-height: 64px;
+$page-size: 8;
+
+.container {
+  @extend .full-width;
+}
+
+.table {
+  @extend .full-width, .column, .full-height;
+}
+
+.table-row {
+  @extend .full-width;
+  margin-bottom: 8px;
+  display: grid;
+  height: $row-height;
+  border-radius: 12px;
+}
+
+.row-odd {
+  @extend .table-row;
+  background-color: $aqua-haze;
+}
+
+.row-even {
+  @extend .table-row;
+  background-color: $white;
+}
+
+.header {
+  @extend .table-row;
+  height: $header-height;
+  background-color: $blue-chill;
+  color: $white;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.item {
+  @extend .row, .start, .middle;
+  padding-left: 24px;
+}
+
+.header-item {
+  @extend .item, .title-2-no-weight, .bold, .text-uppercase, .barlow-font-family;
+  letter-spacing: 0.5px;
+
+  p {
+    @extend .barlow-font-family;
+  }
+}
+
+.table-button {
+  @extend .clickeable-icon, .m-left-2;
+}
+
+.sort-button {
+  @extend .m-left-2;
+  &:hover {
+    path {
+      stroke: $oxford-blue;
+      fill: $oxford-blue;
+    }
+  }
+}
+
+.rotate-icon {
+  transform: rotate(180deg);
+}
+
+.loading {
+  height: 576px;
+}

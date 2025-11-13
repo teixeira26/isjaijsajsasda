@@ -1,0 +1,15 @@
+@import 'imports';
+
+.label {
+  @extend .text-uppercase, .text-center;
+}
+
+.long-value {
+  @include max-lines(3);
+
+  @extend .ellipsis;
+}
+
+.pdf-icon {
+  @extend .row, .center;
+}

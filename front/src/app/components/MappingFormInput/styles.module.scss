@@ -1,0 +1,6 @@
+@import 'imports';
+
+.label {
+    @extend %appear;
+    color: $trout;
+}

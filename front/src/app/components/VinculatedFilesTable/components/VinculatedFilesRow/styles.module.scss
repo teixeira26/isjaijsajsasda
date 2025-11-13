@@ -1,0 +1,32 @@
+@import 'imports';
+
+.long-values-container {
+  @extend .row, .start;
+}
+
+.long-values {
+  @include max-lines(2);
+  @extend .text-no-weight;
+  line-height: 20px;
+}
+
+.file {
+  @extend .small-title;
+  color: $blue-chill;
+}
+
+.item-container {
+  position: relative;
+}
+
+.tooltip-container {
+  top: -70px;
+  left: -220px;
+}
+
+.last-action {
+  @extend .row, .start, .p-left-4, .large-text-no-weight;
+  p {
+    margin-right: 13px;
+  }
+}

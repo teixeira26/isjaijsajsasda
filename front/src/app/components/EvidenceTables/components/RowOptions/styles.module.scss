@@ -1,0 +1,29 @@
+@import 'imports';
+
+.container {
+  @extend .full-width, .full-height, .row, .center, .middle;
+  position: relative;
+}
+
+.drop-down-container {
+  @extend .row, .middle;
+  position: absolute;
+  z-index: 10;
+  top: 57px;
+  right: 10px;
+
+  height: 50px;
+  border-radius: 8px;
+  background-color: $white;
+  box-shadow: 4px 4px 22px rgba($black, 0.25);
+  padding: 0 10px;
+
+  div {
+    &:nth-child(n) {
+      @extend .m-right-1;
+    }
+    &:last-child {
+      @extend .m-right-0;
+    }
+  }
+}

@@ -1,0 +1,38 @@
+@import 'imports';
+
+.input-content {
+  @extend .column,
+  .bottom,
+  .full-width,
+  .full-height,
+  .self-center;
+  position: relative;
+}
+
+.placeholder {
+  @extend .ellipsis;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  min-height: 20px;
+  transition: all 100ms ease;
+  color: rgba($black, 0.5);
+
+  &.focused {
+    @extend .small-text;
+    top: 0px;
+    left: -1px;
+
+    &.area {
+      top: 0;
+    }
+  }
+
+  &.filled {
+    display: none;
+  }
+}
+
+.error-placeholder {
+  color: $red-error;
+}

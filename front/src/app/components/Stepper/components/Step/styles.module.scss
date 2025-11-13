@@ -1,0 +1,35 @@
+@import 'imports';
+
+.container {
+  @extend .column;
+}
+
+.title-container {
+  padding: 0 4px;
+}
+
+.step-text {
+  @extend .m-bottom-1, .semi-bold;
+  font-size: 20px;
+  line-height: 24px;
+  color: $black;
+}
+
+.divider {
+  height: 7px;
+  border-radius: 4px 4px 0 0;
+}
+
+.bottom-divider {
+  @extend .divider, .full-width;
+  background-color: $transparent;
+}
+
+.selected-bottom-divider {
+  @extend .divider, .full-width;
+  background: $ubuntu-background
+}
+
+.not-clickable {
+  cursor: default;
+}

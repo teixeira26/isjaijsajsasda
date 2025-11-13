@@ -1,0 +1,13 @@
+@import 'imports';
+
+.table-body {
+  min-height: 400px;
+}
+
+.extra-evidence-row {
+  grid-template-columns: 80px 200px minmax(250px, 1fr) 150px 150px 70px;
+}
+
+.label {
+  @extend .text-center;
+}

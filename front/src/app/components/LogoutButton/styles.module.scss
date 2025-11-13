@@ -1,0 +1,6 @@
+@import 'imports';
+
+.logout-button {
+    @extend .secondary-button, .m-top-5;
+    width: 170px;
+}

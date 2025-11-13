@@ -1,0 +1,39 @@
+@import 'imports';
+
+.container {
+  @extend .full-width, .column, .space-around;
+  padding: 50px 85px;
+  height: calc(100% - 65px);
+  @include lg {
+    padding: 20px 30px;
+  }
+
+  @include sm {
+    padding: 10px;
+  }
+}
+
+.form-container {
+  @extend .full-width, .full-height, .column, .center, .start;
+}
+
+.buttons-container {
+  @extend .column, .end, .full-width, .m-top-10;
+}
+
+.submit-button {
+  @extend .primary-button;
+}
+
+.step-info-container {
+  @extend .row, .start, .full-width, .m-bottom-4;
+  display: none;
+
+  @include lg {
+    display: block;
+  }
+}
+
+.step-info {
+  @extend .title-2-no-weight, .regular;
+}

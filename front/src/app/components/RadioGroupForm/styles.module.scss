@@ -1,0 +1,18 @@
+@import 'imports';
+
+.group-container {
+  display: grid;
+}
+
+.label {
+  @extend .subtitle-no-weight, .regular;
+  color: $charade;
+}
+
+.checkmark-selected {
+  border-color: $blue-chill !important;
+
+  &::after {
+    background: $blue-chill !important;
+  }
+}

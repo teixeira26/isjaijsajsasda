@@ -1,0 +1,26 @@
+{
+    "compilerOptions": {
+      "target": "esnext",
+      "module": "commonjs",
+      "jsx": "react",
+      "allowSyntheticDefaultImports": true,
+      "baseUrl": "src/",
+      "paths": {
+        "#components/*": ["./app/components/*"],
+        "#screens/*": ["./app/screens/*"],
+        "#config/*": ["./config/*"],
+        "#constants/*": ["./constants/*"],
+        "#redux/*": ["./redux/*"],
+        "#services/*": ["./services/*"],
+        "#utils/*": ["./utils/*"],
+        "#models/*": ["./models/*"],
+        "#hooks/*": ["./hooks/*"],
+        "#assets/*": ["./assets/*"],
+        "#propTypes/*": ["./propTypes/*"],
+        "#scss": ["./scss"]
+      }
+    },
+    "include": ["src"],
+    "exclude": ["node_modules", ".history"]
+  }
+  

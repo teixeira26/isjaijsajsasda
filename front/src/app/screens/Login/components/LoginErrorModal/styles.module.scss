@@ -1,0 +1,15 @@
+@import 'imports';
+
+.container {
+    @extend .column, .center, .middle, .full-width;
+    padding: 30px 20px;
+}
+
+.button {
+    @extend .primary-button, .m-top-4, .text-uppercase;
+    background-color: $ubuntu-primary;
+}
+
+.title {
+    text-align: center;
+}

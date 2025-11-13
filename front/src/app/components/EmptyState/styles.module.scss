@@ -1,0 +1,26 @@
+@import 'imports';
+
+$image-size: 120px;
+
+.container {
+  @extend .column, .middle, .center;
+}
+
+.double-file {
+  width: $image-size;
+  height: $image-size;
+  margin-bottom: 28px;
+}
+
+.title {
+  @extend .medium-text-no-weight, .barlow-font-family, .bold;
+  color: $gray;
+  margin-bottom: 8px;
+}
+
+.description {
+  @extend .regular, .subtitle-no-weight;
+  line-height: 24px;
+  color: $gray;
+  margin-bottom: 28px;
+}

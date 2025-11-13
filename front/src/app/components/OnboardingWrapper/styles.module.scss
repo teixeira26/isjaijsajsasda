@@ -1,0 +1,48 @@
+@import 'imports';
+
+.container {
+  @extend .row,
+  .full-width,
+  .full-height;
+
+  background-color: $white;
+
+@include lg {
+    flex-direction: column;
+  }
+}
+
+.illustration-container {
+  @extend .half-width,
+  .full-height;
+
+  color: $white;
+
+@include lg {
+    width: 100%;
+  }
+}
+
+.illustration-with-display {
+  @extend .row;
+}
+
+.illustration-container-color {
+  background-color: $ubuntu-primary;
+}
+
+.content-container {
+  @extend .half-width,
+  .column;
+
+  height: 100vh;
+@include lg {
+    padding: 30px 20px;
+    width: 100%;
+  }
+  overflow-y: auto;
+}
+
+.default-landscape {
+  @extend .middle;
+}

@@ -1,0 +1,21 @@
+@import 'imports';
+
+.editable-field-container {
+  @extend .m-left-3, .m-right-3;
+  width: 250px;
+}
+
+.buttons-container {
+  @extend .row;
+  margin-bottom: 29px;
+  
+  > * {
+    @extend .m-right-2;
+  }
+
+  svg {
+    $icon-size: 20px;
+    width: $icon-size;
+    height: $icon-size;
+  }
+}

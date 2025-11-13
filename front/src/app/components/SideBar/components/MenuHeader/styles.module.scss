@@ -1,0 +1,38 @@
+@import "imports";
+
+$open-width: 292px;
+$close-width: 80px;
+$icon-size: 24px;
+$logo-height: 85px;
+
+.icon {
+  width: $icon-size;
+  height: $icon-size;
+  cursor: pointer;
+}
+
+.menu-header {
+  @extend .full-width, .row, .middle;
+  overflow: hidden;
+  height: $logo-height;
+  min-width: $open-width;
+}
+
+.logo-container {
+  @extend .full-height, .row, .middle;
+  width: calc($open-width - $close-width);
+}
+
+.logo-container-close {
+  display: none;
+}
+
+.logo {
+  width: 146px;
+  height: 44px;
+}
+
+.menu-icon-container {
+  @extend .full-height, .row, .middle, .center;
+  width: $close-width;
+}

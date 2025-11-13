@@ -1,0 +1,111 @@
+@import "imports";
+
+.imported-row {
+  cursor: pointer;
+  &:hover {
+    filter: drop-shadow(4px 4px 22px rgba($black, 0.25));
+  }
+}
+
+.container {
+  height: inherit;
+}
+
+.select-button {
+  @extend .p-left-3;
+}
+
+.number {
+  @extend .small-title, .row, .start;
+  color: $blue-chill;
+}
+
+.long-values-container {
+  @extend .row, .start, .p-right-3; 
+}
+
+.long-values {
+  @include max-lines(2);
+  @extend .large-text-no-weight, .text-uppercase;
+}
+
+.last-action {
+  @extend .row, .start, .large-text-no-weight;
+  margin-right: 13px;
+}
+
+.last-action-button {
+  @extend .row, .start;
+  position: relative;
+  padding: 4px;
+  width: 160px;
+}
+
+.last-action-hover-label {
+  @extend .large-text-no-weight, .bold;
+  padding: 4px;
+  position: absolute;
+  content: '';
+  top: -125%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 8;
+  
+  white-space: nowrap;
+  color: $white;
+  background-color: $oxford-blue;
+  border-radius: 4px;
+  text-transform: none;
+}
+
+.last-action-hover-label::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: $oxford-blue transparent transparent transparent;
+}
+
+.last-action-hovering {
+  background-color: $french-pass;
+  border-radius: 4px;
+}
+
+.with-last-action {
+  @extend .bold, .underline;
+
+  color: $blue-chill;
+}
+
+.actions {
+  @extend .row, .p-right-3, .start;
+
+  padding-left: 0;
+  gap: 10px;
+  position: relative;
+}
+
+.favorite-button {
+  @extend .row, .center;
+}
+
+.status {
+  @extend .row, .start;
+}
+
+.type-badge {
+  background-color: $ghost
+}
+
+.type-container {
+  padding: 0;
+}
+
+.error-container {
+  top: -73px;
+  left: -212px;
+}
+

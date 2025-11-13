@@ -1,0 +1,146 @@
+@import 'variables/colors';
+@import 'layout';
+@import 'fonts';
+
+$icon-size: 36px;
+
+.button {
+  padding: 13px 16px;
+  transition: all 0.25s ease;
+  color: $white;
+  border-radius: 12px;
+
+  &.disabled {
+    background: $gray-default;
+  }
+}
+
+.tertiary-button {
+  @extend .button;
+  background: $white;
+  color: $black;
+}
+
+.roundend-svg-butto {
+  @extend .row, .center, .middle;
+  background-color: $santas-gray;
+}
+
+.link-button {
+  @extend .small-title;
+  color: $blue;
+}
+
+.tag {
+  @extend .subtitle-no-weight, .regular, .row, .middle;
+  height: 30px;
+  background-color: rgba($blue, 0.2);
+  padding: 10px 15px;
+  border-radius: 27px;
+}
+
+.clickeable-text {
+  @extend .large-text;
+
+  cursor: pointer;
+
+  color: $ubuntu-primary;
+}
+
+.ubuntu-button {
+  @extend .row, .middle, .center, .title-2-no-weight, .bold;
+  position: relative;
+  width: 178px;
+  height: 36px;
+  border-radius: 8px;
+  box-shadow: 0px 1px 4px rgba($black, 0.25);
+  letter-spacing: 0.5px;
+
+  &:disabled {
+    pointer-events: none
+  }
+}
+
+.button-colors-primary {
+  background-color: $blue-chill;
+  color: $white;
+  stroke: $white; 
+}
+
+.primary-button {
+  @extend .ubuntu-button, .button-colors-primary;
+
+  &:hover:not(:focus-visible) {
+    background: $java;
+  }
+
+  &:focus-visible {
+    border: 2px solid $ubuntu-primary;
+  }
+}
+
+.button-colors-secondary {
+  background-color: $white;
+  color: $blue-chill;
+  stroke: $blue-chill;
+}
+
+.button-secondary-focus {
+  border-color: $ubuntu-primary;
+  color: $ubuntu-primary;
+  stroke: $ubuntu-primary;
+}
+
+.secondary-button {
+  @extend .ubuntu-button, .button-colors-secondary;
+  border: 2px solid $blue-chill;
+
+  &:hover:not(:focus-visible) {
+    @extend .button-colors-primary;
+    outline: none;
+  }
+
+  &:focus-visible {
+    @extend .button-secondary-focus;
+  }
+}
+
+.error-colors { 
+  background-color: $red-500;
+  color: $white;
+  stroke: $white; 
+}
+
+.error-colors-inverted {
+  background-color: $white;
+  color: $red-500;
+  stroke: $red-500;
+}
+
+.error-button {
+  @extend .ubuntu-button, .error-colors;
+
+  &:hover {
+    border: 2px solid $red-500;
+    @extend .error-colors-inverted;  
+  }
+}
+
+.clickeable-icon {
+  @extend .row, .center, .middle;
+  width: $icon-size;
+  height: $icon-size;
+  border-radius: 50%;
+
+  &:hover {
+    background-color: $french-pass;
+    box-shadow: 1px 1px 5px rgba($biscay, 0.3);
+  }
+}
+
+.clickeable {
+  $size: 24px;
+  width: $size;
+  height: $size;
+  cursor: pointer;
+}

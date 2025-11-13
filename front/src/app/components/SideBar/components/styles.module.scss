@@ -1,0 +1,196 @@
+@import 'imports';
+$menu-icon-size: 24px;
+$menu-text-height: 20px;
+$sub-item-size: 15px;
+$profile-radius: 32px;
+$workspace-radius: 8px;
+
+%menu-item {
+  @extend .row,
+  .middle,
+  .full-width;
+
+  padding: 12px 10px;
+
+  height: 48px;
+  text-align: left;
+  stroke: $tuna;
+}
+
+.sub-menu {
+  @extend .row,
+  .middle,
+  .full-width,
+  .space-between;
+}
+
+.sub-menu-title {
+  @extend .title-2-no-weight, .light, .m-left-2;
+  color: $black;
+}
+
+.sub-menu-label {
+  @extend .smaller-text;
+}
+
+.sub-menu-title-clicked {
+  @extend .sub-menu-title;
+}
+
+.inner-container {
+  @extend .column,
+  .full-width;
+  justify-content: center;
+  align-items: center;
+  margin: 4px 0;
+}
+
+.container {
+  @extend .row, .middle;
+}
+
+.menu-item-selected {
+  @extend %menu-item;
+  background-color: $turquoise-blue;
+  border-radius: 8px;
+}
+
+.menu-item-close-selected {
+  @extend .menu-item-selected;
+  path {
+    stroke: inherit;
+  }
+}
+
+.menu-item-not-selected {
+  @extend %menu-item;
+
+  color: $white;
+}
+
+.menu-item-hovered {
+  @extend %menu-item;
+  background-color: $aero-blue;
+  border-radius: 8px;
+}
+
+.menu-icon {
+  width: $menu-icon-size;
+  height: $menu-icon-size;
+  margin-left: 2px;
+  &.secondary path {
+    fill: $torch-red;
+  }
+}
+
+.menu-icon-selected {
+  border-radius: 30px;
+}
+
+.selected-text {
+  color: $brand-primary;
+}
+
+.sub-menu-container {
+  @extend .full-width;
+  padding-left: 20px;
+
+  color: $brand-primary;
+}
+
+.sub-item {
+  @extend .smaller-text;
+}
+
+.sub-item-icon {
+  width: $sub-item-size;
+  height: $sub-item-size;
+}
+
+.sub-menu-hidden {
+  display: none;
+}
+
+.label {
+  @extend .ellipsis, .title-2-no-weight;
+  text-overflow: clip;
+
+  color: $oxford-blue;
+}
+
+.label-weight-not-selected {
+  font-weight: 400 !important;
+}
+
+.label-weight-selected {
+  font-weight: 700 !important;
+}
+
+.right-button {
+  padding-left: 4px;
+}
+
+.profile-container {
+  padding-left: 4px !important;
+}
+
+%bottom-item{
+  @extend .row,
+  .middle,
+  .full-width;
+
+  padding-left: 2px;
+
+  height: 48px;
+  text-align: left;
+  stroke: $tuna;
+}
+
+.bottom-container {
+  @extend .middle, .center;
+}
+
+.bottom-item-selected {
+  @extend %bottom-item;
+  background-color: $turquoise-blue;
+}
+
+.profile-item-selected {
+  @extend .bottom-item-selected;
+  border-radius: $profile-radius;
+}
+
+.workspace-item-selected {
+  @extend .bottom-item-selected;
+  border-radius: $workspace-radius;
+}
+
+.profile-item-close-selected {
+  @extend .profile-item-selected,
+  %bottom-item;
+}
+
+.workspace-item-close-selected {
+  @extend .workspace-item-selected,
+  %bottom-item;
+}
+
+.bottom-item-not-selected {
+  @extend %bottom-item;
+  color: $white;
+}
+
+.bottom-item-hovered {
+  @extend %bottom-item;
+  background-color: $aero-blue;
+}
+
+.profile-item-hovered {
+  @extend .bottom-item-hovered;
+  border-radius: $profile-radius;
+}
+
+.workspace-item-hovered {
+  @extend .bottom-item-hovered;
+  border-radius: $workspace-radius;
+}

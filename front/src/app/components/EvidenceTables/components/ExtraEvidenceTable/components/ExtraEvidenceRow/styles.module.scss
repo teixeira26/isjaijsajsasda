@@ -1,0 +1,14 @@
+@import 'imports';
+
+.label {
+  @include max-lines(2);
+  @extend .text-uppercase;
+}
+
+.long-value {
+  @include max-lines(2);
+}
+
+.pdf-icon {
+  @extend .row, .center;
+}

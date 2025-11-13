@@ -1,0 +1,37 @@
+@import 'imports';
+
+.container {
+  @extend .column, .start;
+  padding: 25px 91px;
+  height: 100vh;
+  background-color: $alabaster;
+}
+
+.back-container {
+  margin-bottom: 60px;
+}
+
+.title-text {
+  @extend .medium-text-no-weight, .bold, .barlow-font-family;
+  margin-bottom: 8px;
+  color: $charade;
+}
+
+.subtitle-text {
+  @extend .subtitle-2-no-weight, .bold, .m-bottom-4;
+  color: $charade;
+}
+
+.input-text {
+  @extend .regular-text;
+  color: $charade;
+}
+
+.input-container {
+  height: 136px;
+  background-color: $white;
+}
+
+.hidden-label {
+  display: none;
+}

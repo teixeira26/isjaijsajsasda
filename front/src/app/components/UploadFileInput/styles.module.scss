@@ -1,0 +1,13 @@
+@import 'imports';
+
+.upload-file-input {
+  display: none;
+}
+
+.icon {
+  cursor: pointer;
+}
+
+.file-input {
+  @extend .ellipsis, .p-right-1;
+}

@@ -1,0 +1,13 @@
+@import 'imports';
+
+.checkmark {
+  margin-right: 24px;
+}
+
+.checkmark-selected {
+  border-color: $blue-chill !important;
+
+  &::after {
+    border-color: $blue-chill !important;
+  }
+}

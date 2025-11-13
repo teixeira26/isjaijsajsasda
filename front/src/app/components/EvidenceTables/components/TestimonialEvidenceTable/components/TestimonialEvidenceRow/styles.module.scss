@@ -1,0 +1,6 @@
+@import 'imports';
+
+.label {
+  @include max-lines(2);
+  @extend .text-uppercase;
+}

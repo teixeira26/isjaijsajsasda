@@ -1,0 +1,10 @@
+@import 'imports';
+
+.table-body {
+  min-height: 400px;
+}
+
+.testimonial-evidence-row {
+  grid-template-columns: 120px 130px 170px minmax(200px, 1fr) minmax(120px, 150px) minmax(100px, 120px) minmax(100px, 120px) 70px;
+}
+

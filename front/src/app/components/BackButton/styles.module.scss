@@ -1,0 +1,16 @@
+@import 'imports';
+
+.container {
+  @extend .full-width, .row, .middle;
+  height: 36px;
+}
+
+.inner-container {
+  @extend .row, .middle;
+  cursor: pointer;
+}
+
+.link-text {
+  @extend .small-title, .m-left-1;
+  color: $trout;
+}

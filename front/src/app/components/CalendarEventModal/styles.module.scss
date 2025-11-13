@@ -1,0 +1,85 @@
+@import 'imports';
+
+.modal {
+  border: none;
+  border-top: 6px solid $blue-chill;
+  min-width: 500px;
+  overflow: visible;
+}
+
+.header {
+  @extend .row, .end, 
+  .m-top-2,
+  .m-bottom-0,
+  .p-right-8;
+}
+
+.modal-title {
+  @extend .full-width, .larger-title, .bold;
+  overflow-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.container {
+  @extend .full-width, .row, .wrap;
+  gap: 20px;
+  padding: 0 32px 48px 32px;
+}
+
+.reminder-container {
+  @extend .full-width;
+}
+
+.field-container {
+  display: inline-block;
+}
+
+.field-title {
+  @extend .bold, .m-top-1, .m-bottom-3; 
+  font-size: 20px;
+  line-height: 24px;
+  color: $mini-shaft;
+}
+
+.field-inner-container {
+  display: inline-flex;
+  align-items: center;
+}
+
+.label {
+  @extend .title-2-no-weight, .regular;
+}
+
+.secondary-label {
+  @extend .subtitle-no-weight, .regular;
+}
+
+.link {
+  color: $dark-blue;
+  text-decoration: underline $dark-blue;
+  cursor: pointer;
+}
+
+.icon {
+  @extend .m-right-2;
+}
+
+.reminder-icon {
+  @extend .icon;
+  @include event-type-icon($cornflower-blue);
+}
+
+.other-icon {
+  @extend .icon;
+  @include event-type-icon($endeavour);
+}
+
+.audience-icon {
+  @extend .icon;
+  @include event-type-icon($genoa);
+}
+
+.expiration-icon {
+  @extend .icon;
+  @include event-type-icon($crail);
+}

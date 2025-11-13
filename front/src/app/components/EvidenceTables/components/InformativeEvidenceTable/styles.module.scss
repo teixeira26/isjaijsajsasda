@@ -1,0 +1,13 @@
+@import 'imports';
+
+.table-body {
+  min-height: 400px;
+}
+
+.informative-evidence-row {
+  grid-template-columns: 120px 120px minmax(120px, 0.3fr) minmax(200px, 1fr) minmax(120px, 150px) 150px 70px;
+}
+
+.judicial-office-body {
+  width: 90px;
+}

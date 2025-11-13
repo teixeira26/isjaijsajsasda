@@ -1,0 +1,28 @@
+@import 'imports';
+
+$button-width: 178px;
+$icon-size: 24px;
+
+.container {
+  position: relative;
+}
+
+.icon {
+  margin: 0;
+  height: $icon-size;
+  width: $icon-size;
+}
+
+.options-inner-container {
+  @extend .column;
+  row-gap: 24px;
+}
+
+.scrollable-container {
+  @include space-between-components(15px, 0px);
+  @extend .column, .scrollbar;
+  scrollbar-gutter: stable both-edges;
+  max-height: 450px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}

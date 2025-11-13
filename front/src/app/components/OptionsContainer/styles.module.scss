@@ -1,0 +1,38 @@
+@import 'imports';
+
+$border-radius: 6px;
+$container-min-width: 334px;
+
+.container {
+  position: absolute;
+  z-index: 15;
+
+  min-width: $container-min-width;
+  border-radius: $border-radius;
+  background-color: $white;
+  box-shadow: 4px 4px 22px rgba($black, 0.25);
+  padding: 16px;
+}
+
+.inner-container {
+  @extend .full-width;
+  padding: 12px 0;
+  border-top: 5px solid $blue-chill;
+  border-radius: $border-radius;
+  background-color: $black-squeeze;
+}
+
+.title-container {
+  @extend .row, .middle, .space-between, .m-bottom-2;
+}
+
+.options-title {
+  @extend .text-uppercase, .title;
+}
+
+.icon {
+  $icon-size: 24px;
+  width: $icon-size;
+  height: $icon-size;
+  cursor: pointer;
+}

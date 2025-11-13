@@ -1,0 +1,52 @@
+@import 'imports';
+
+$breakpoint: 1700px;
+
+.container {
+  @extend .full-width, .row;
+  height: 210px;
+
+  @include customBreakpoint($breakpoint) {
+    height: auto;
+  }
+
+  @include xxl {
+    flex-direction: column;
+  }
+}
+
+.inner-container {
+  display: inline-flex;
+  align-items: center;
+}
+
+.add-fields-button {
+  @extend .inner-container;
+  cursor: pointer;
+
+  > p {
+    @extend .m-right-1, .subtitle-no-weight, .bold;
+    color:  $blue-chill;
+  }
+}
+
+.title-container {
+  width: 500px;
+
+  @include xxl {
+    margin-bottom: 30px;
+  }
+}
+
+.inputs-container {
+  @extend .column;
+  flex-wrap: wrap;
+
+  > * {
+    @extend .m-bottom-1, .m-left-14;
+  }
+
+  @include customBreakpoint($breakpoint) {
+    flex-wrap: nowrap;
+  }
+}

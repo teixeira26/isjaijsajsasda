@@ -1,0 +1,28 @@
+@import "imports";
+
+.table {
+  @extend .full-width, .column;
+  min-width: 700px;
+}
+
+.header {
+  @extend .row, .middle, .m-bottom-6, .m-top-5;
+}
+
+.footer {
+  @extend .row, .center, .middle;
+  height: 70px;
+  font-size: 16px;
+}
+
+.container {
+  width: 100%;
+}
+
+.table-container {
+  @extend .column, .full-height;
+}
+
+.basic-table-container {
+  min-height: 700px;
+}

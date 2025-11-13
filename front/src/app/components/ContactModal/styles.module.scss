@@ -1,0 +1,16 @@
+@import 'imports';
+
+.modal-container {
+    width: 25%;
+    min-width: 315px;
+    background: $white;
+    border-radius: 17px;
+}
+
+.container {
+    @extend .column, .start, .m-left-5, .m-right-5;
+}
+
+.contact-fields-container {
+    @extend .full-width;
+}

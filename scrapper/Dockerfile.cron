@@ -1,0 +1,110 @@
+# Usar imagen oficial de Playwright que ya funciona
+FROM mcr.microsoft.com/playwright/python:v1.40.0-jammy
+
+# Variables de entorno
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONPATH=/app
+ENV PIP_DISABLE_PIP_VERSION_CHECK=1
+ENV PIP_NO_CACHE_DIR=1
+
+# Variables para Node.js y threading
+ENV UV_THREADPOOL_SIZE=4
+ENV NODE_OPTIONS="--max-old-space-size=512 --no-deprecation"
+ENV PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1
+
+# Crear directorio de trabajo
+WORKDIR /app
+
+# Copiar requirements.txt e instalar dependencias Python
+COPY requirements.txt .
+
+# Instalar todas las dependencias incluyendo playwright
+RUN python -m pip install --quiet --no-warn-script-location -r requirements.txt
+
+# Copiar el código de la aplicación
+COPY . .
+
+# Crear directorios necesarios
+RUN mkdir -p /app/logs /app/data
+
+# Crear script para el cron job (salida a stdout para CloudWatch)
+RUN echo '#!/bin/bash\n\
+cd /app\n\
+echo "$(date): [CRON] Ejecutando scraper programado..."\n\
+# Agregamos el "--mode actions" para que este cron ejecute una función específica del scrapper que solo actualiza los expedientes suscritos\n\
+exec su -s /bin/bash appuser -c "PLAYWRIGHT_BROWSERS_PATH=0 python main.py --mode actions"\n\
+echo "$(date): [CRON] Scraper completado"\n\
+echo "---"' > /app/run_cron_scraper.sh && \
+    chmod +x /app/run_cron_scraper.sh
+# Instalar navegador Chromium globalmente (como root)    
+RUN PLAYWRIGHT_BROWSERS_PATH=0 playwright install chromium
+
+# Crear script de inicialización mejorado con configuración de MongoDB y cron
+RUN echo '#!/bin/bash\n\
+set -e\n\
+\n\
+# Instalar cron si no existe\n\
+if ! command -v cron &> /dev/null; then\n\
+    echo "Instalando cron..."\n\
+    apt-get update && apt-get install -y cron && rm -rf /var/lib/apt/lists/* || true\n\
+fi\n\
+\n\
+# Configurar cron job\n\
+# Ejecutar cada 5 minutos para pruebas en develop\n\
+# echo "*/5 * * * * /app/run_cron_scraper.sh >> /app/logs/cron_scraper.log 2>&1" | crontab -\n\
+# Ejecutar cada 5 horas en producción\n\
+echo "0 */5 * * * /app/run_cron_scraper.sh >> /app/logs/cron_scraper.log 2>&1" | crontab -\
+\n\
+# Configurar threading para Docker\n\
+export PYTHONTHREADS=1\n\
+export PYMONGO_MAX_POOL_SIZE=${PYMONGO_MAX_POOL_SIZE:-5}\n\
+export PYMONGO_MIN_POOL_SIZE=${PYMONGO_MIN_POOL_SIZE:-1}\n\
+export UVICORN_WORKERS=1\n\
+\n\
+# Iniciar cron en background\n\
+echo "Iniciando cron daemon..."\n\
+cron\n\
+\n\
+if [ ! -f /app/.browsers_installed ]; then\n\
+    echo "Installing Playwright browsers..."\n\
+    export UV_THREADPOOL_SIZE=2\n\
+    export NODE_OPTIONS="--max-old-space-size=256"\n\
+    timeout 300 PLAYWRIGHT_BROWSERS_PATH=0 python -m playwright install chromium || {\n\
+        echo "Browser installation failed, but continuing..."\n\
+    }\n\
+    touch /app/.browsers_installed\n\
+    echo "Browser installation completed or skipped"\n\
+fi\n\
+\n\
+echo "Starting application with Docker optimizations..."\n\
+echo "Cron job configurado para ejecutar cada 1 minuto: python main.py"\n\
+echo "Logs disponibles en CloudWatch"\n\
+\n\
+# Ejecutar el comando principal\n\
+exec su -s /bin/bash appuser -c "$*"' > /app/init.sh && chmod +x /app/init.sh
+
+# Crear script de aplicación optimizado para Docker
+RUN echo '#!/usr/bin/env python3\n\
+import os\n\
+import sys\n\
+\n\
+# Configurar threading específicamente para Docker\n\
+os.environ["PYMONGO_MAX_POOL_SIZE"] = os.environ.get("PYMONGO_MAX_POOL_SIZE", "5")\n\
+os.environ["PYMONGO_MIN_POOL_SIZE"] = os.environ.get("PYMONGO_MIN_POOL_SIZE", "1")\n\
+\n\
+# Importar y ejecutar la aplicación original\n\
+if __name__ == "__main__":\n\
+    exec(open("api_server.py").read())' > /app/api_docker.py && chmod +x /app/api_docker.py
+
+# Exponer el puerto de la API
+EXPOSE 8081
+
+# Crear un usuario no-root para ejecutar la aplicación
+RUN useradd --create-home --shell /bin/bash appuser && \
+    chown -R appuser:appuser /app
+    
+# Comando por defecto para ejecutar la API con inicialización y cron
+ENTRYPOINT ["/app/init.sh"]
+
+CMD ["python", "api_docker.py"] 

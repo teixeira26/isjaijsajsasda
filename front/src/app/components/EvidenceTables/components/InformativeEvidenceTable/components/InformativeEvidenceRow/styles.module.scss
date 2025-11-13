@@ -1,0 +1,13 @@
+@import 'imports';
+
+.label { 
+  @extend .text-uppercase, .ellipsis;
+
+  white-space: normal;
+}
+
+.long-value {
+  @extend .ellipsis;
+
+  white-space: normal;
+}

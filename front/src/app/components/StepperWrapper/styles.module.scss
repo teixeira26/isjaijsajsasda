@@ -1,0 +1,9 @@
+@import 'imports';
+
+.container {
+  @extend .full-width, .full-height, .self-top;
+  
+  @include lg {
+    padding-top: 0;
+  }
+}

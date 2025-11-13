@@ -1,0 +1,29 @@
+@import 'imports';
+
+.container {
+  @extend .row;
+}
+
+.border {
+  @extend .p-bottom-8, .m-bottom-8;
+  border-bottom: 0.5px solid rgba($gray, 0.3);
+}
+
+.checkbox-group-container {
+  @include space-between-components(30px, 60px);
+  @extend .column, .m-left-16;
+  flex-wrap: wrap;
+  max-height: 100px;
+
+  @include xxl {
+    max-height: none;
+  }
+}
+
+.section-title-container {
+  margin-left: 8px;
+}
+
+.description {
+  max-width: 400px;
+}

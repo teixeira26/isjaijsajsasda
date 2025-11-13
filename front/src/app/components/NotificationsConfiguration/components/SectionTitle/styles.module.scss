@@ -1,0 +1,16 @@
+@import 'imports';
+
+.title-container {
+  width: 500px;
+
+}
+
+.main-title {
+  @extend .title-2-no-weight, .bold, .m-bottom-2;
+  color: $black;
+}
+
+.description {
+  @extend .subtitle-no-weight;
+  color: $gray;
+}

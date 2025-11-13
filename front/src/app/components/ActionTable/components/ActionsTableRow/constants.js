@@ -1,0 +1,20 @@
+import i18next from 'i18next';
+
+import { PJN_ACTION_TYPE_VALUES } from '#constants/pjn/action';
+import { STATUS_BADGE_BGS } from '#components/StatusBadge/constants';
+
+export const FILE_STATUS_LABEL = {
+  [PJN_ACTION_TYPE_VALUES.INCORPORATED]: i18next.t('ActionStatus:incorporated'),
+  [PJN_ACTION_TYPE_VALUES.ADDED]: i18next.t('ActionStatus:added'),
+  [PJN_ACTION_TYPE_VALUES.SIGNATURE_OFFICE]: i18next.t('ActionStatus:officeSignature'),
+  [PJN_ACTION_TYPE_VALUES.MOVEMENT]: i18next.t('ActionStatus:movement'),
+  [PJN_ACTION_TYPE_VALUES.CHANGE_FILE_STATE]: i18next.t('ActionStatus:stateChanges')
+};
+
+export const STATUS_STYLES = {
+  [PJN_ACTION_TYPE_VALUES.INCORPORATED]: STATUS_BADGE_BGS.AQUA,
+  [PJN_ACTION_TYPE_VALUES.SIGNATURE_OFFICE]: STATUS_BADGE_BGS.VIOLET,
+  [PJN_ACTION_TYPE_VALUES.MOVEMENT]: STATUS_BADGE_BGS.YELLOW,
+  [PJN_ACTION_TYPE_VALUES.CHANGE_FILE_STATE]: STATUS_BADGE_BGS.RED,
+  [PJN_ACTION_TYPE_VALUES.ADDED]: STATUS_BADGE_BGS.GREEN
+};

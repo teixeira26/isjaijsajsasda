@@ -1,0 +1,90 @@
+@import 'imports';
+
+$open-width: 292px;
+$close-width: 80px;
+$logo-height: 85px;
+
+.side-bar {
+  @extend %slide-in-left, .full-height;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: $open-width;
+  overflow: hidden;
+  background: $black-squeeze;
+  z-index: 30;
+}
+
+.side-bar-collapse {
+  @extend %slide-out-left;
+  width: $close-width;
+}
+
+.container {
+  @extend .full-width, .column, .space-between, .center;
+  height: calc(100% - $logo-height);
+  padding: 25px 16px;
+}
+
+.inner-container {
+  @extend .full-width;
+}
+
+.divider {
+  @extend .full-width;
+  border-bottom: 1px solid $mobster;
+  margin-bottom: 12px;
+}
+
+.icon-container {
+  @extend .m-bottom-4;
+  height: 24px;
+  position: relative;
+  svg {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    cursor: pointer;
+  }
+}
+
+.icon-container-close {
+  svg {
+    animation: rotating $animation-duration $ease-in-out forwards;
+  }
+}
+
+@keyframes rotating {
+  from {
+    transform: rotate(180deg);
+  }
+  to {
+    right: 50%;
+    transform: rotate(180deg) translateX(-50%);
+  }
+}
+
+%slide-in-left {
+  animation: slide-in-left $animation-duration $ease-in-out;
+}
+%slide-out-left {
+  animation: slide-out-left $animation-duration $ease-in-out;
+}
+
+@keyframes slide-in-left {
+  100% {
+    width: $open-width;
+  }
+  0% {
+    width: $close-width;
+  }
+}
+
+@keyframes slide-out-left {
+  100% {
+    width: $close-width;
+  }
+  0% {
+    width: $open-width;
+  }
+}

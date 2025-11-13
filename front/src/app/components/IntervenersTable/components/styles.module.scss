@@ -1,0 +1,32 @@
+@import 'imports';
+
+$icon-size: 20px;
+
+.icon {
+  width: $icon-size;
+  height: $icon-size;
+  cursor: pointer;
+  path {
+    fill: $black;
+  }
+}
+
+.editable-field {
+  @extend .text-no-weight, .regular;
+
+  text-align: left;
+}
+
+.editable-field-text {
+  @extend .text-no-weight, .ellipsis;
+}
+
+.field {
+  @include max-lines(2);
+}
+
+.table-row-field {
+  @extend .text-no-weight;
+
+  color: $mini-shaft;
+}

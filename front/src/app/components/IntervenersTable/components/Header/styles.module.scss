@@ -1,0 +1,18 @@
+@import 'imports';
+
+.container {
+  @extend .full-width, 
+  .row, 
+  .center, 
+  .middle, 
+  .title-2-no-weight,
+  .bold,
+  .text-uppercase,
+  .m-top-10,
+  .barlow-font-family;
+
+  padding: 16px 0;
+  border-radius: 12px;
+  background-color: $blumine;
+  color: $white;
+}

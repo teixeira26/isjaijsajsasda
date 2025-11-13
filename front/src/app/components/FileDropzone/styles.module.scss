@@ -1,0 +1,49 @@
+@import 'imports';
+
+.drop-zone-container {
+  @extend .column, .full-width, .space-between;
+  border: 1px dashed black;
+  border-radius: 5px;
+  max-width: 500px;
+  padding: 20px;
+}
+
+.drop-zone {
+  @extend .column, .center, .space-evenly, .full-width;
+  border-bottom: none;
+  border-radius: 5px 5px 0 0;
+  @include sm {
+    padding: 10px;
+  }
+  padding: 30px;
+}
+
+.upload-img {
+  height: 100px;
+}
+
+.dropzone-footer {
+  @extend .column, .center, .middle, .full-width;
+  background-color: $zerf-violet;
+  border-radius: 5px;
+  border-top: none;
+  color: $white;
+  height: 125px;
+  padding: 15px;
+};
+
+.types-container {
+  @extend .row, .wrap;
+}
+
+.footer-text {
+  @extend .large-text, .bold;
+}
+
+.type-label {
+  @extend .large-text, .m-right-2;
+}
+
+.drop-zone-input {
+  @extend .full-height;
+}

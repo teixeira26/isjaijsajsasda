@@ -1,0 +1,82 @@
+@import 'imports';
+$line-height: 40px;
+
+.row-container {
+  @extend .full-width,
+  .row,
+  .space-between,
+  .middle;
+
+  max-width: 100%;
+  padding: 8px 25px;
+
+  animation: slide-in-line $animation-duration-slow $ease-in-out;
+
+  background-color: rgba($zerf-violet, 0.2);
+
+  &.is-closing {
+    animation: slide-out-line $animation-duration $ease-in-out;
+  }
+}
+
+@keyframes slide-in-line {
+  0% {
+    height: 0;
+
+    transform: translateY(-$line-height);
+  }
+
+  100% {
+    height: $line-height;
+
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-out-line {
+  0% {
+    height: $line-height;
+
+    transform: translateY(0);
+  }
+
+  100% {
+    height: 0;
+
+    transform: translateY(-$line-height);
+  }
+}
+
+.message-container {
+  @extend .row,
+  .middle;
+
+  max-width: 100%;
+}
+
+.lock-icon {
+  @extend .m-right-3;
+
+  height: 20px;
+}
+
+.message {
+  @extend .text-no-weight,
+  .medium;
+
+  overflow: hidden;
+
+  margin-right: 20px;
+}
+
+.close-icon {
+  height: 20px;
+}
+
+.big-button {
+  @extend .primary-button;
+
+  width: 150px;
+  height: 32px;
+  padding: 0 20px;
+}

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 38 38">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #2b3039;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 1.5px;
+      }
+
+      .cls-2 {
+        fill: #2b3039;
+      }
+
+      .cls-3 {
+        fill: #74f4de;
+        stroke: #1ecaab;
+      }
+    </style>
+  </defs>
+  <!-- Generator: Adobe Illustrator 28.6.0, SVG Export Plug-In . SVG Version: 1.2.0 Build 709)  -->
+  <g>
+    <g id="Capa_1">
+      <g>
+        <path class="cls-3" d="M19,.5h0c10.2,0,18.5,8.3,18.5,18.5h0c0,10.2-8.3,18.5-18.5,18.5h0C8.8,37.5.5,29.2.5,19h0C.5,8.8,8.8.5,19,.5Z"/>
+        <path class="cls-2" d="M22.1,16.4l-2.4-7.2-2.4,7.2-6,2.2,6,2.2,2.4,7.2,2.4-7.2,6-2.2-6-2.2Z"/>
+        <path class="cls-1" d="M11.4,9.3v4.2M9.3,11.4h4.2M12.4,23.9v4.2M10.3,26h4.2M19.7,9.3l2.4,7.2,6,2.2-6,2.2-2.4,7.2-2.4-7.2-6-2.2,6-2.2,2.4-7.2Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

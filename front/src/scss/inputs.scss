@@ -1,0 +1,156 @@
+@import 'variables/colors';
+
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px $white inset;
+}
+
+input[type="number"] { 
+  -moz-appearance: textfield; 
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  margin: 0;
+  -webkit-appearance: none;
+}
+
+.default-container {
+  @extend .column, .full-width, .m-bottom-2;
+  position: relative;
+}
+
+.input-label {
+  @extend .subtitle-no-weight, .regular;
+}
+
+.input-container-without-hover {
+  @extend .row, .middle, .subtitle-no-weight, .light, .full-width, .m-top-1;
+  position: relative;
+  box-sizing: border-box;
+  padding: 11px 17px;
+  border: 1px solid $gray;
+  border-radius: 6px;
+
+  &.input-error {
+    border-color: $red-error;
+    outline-color: $red-error;
+  }
+
+  &.input-ok {
+    border-color: $ubuntu-primary;
+  }
+
+  &.no-border {
+    border-bottom: none;
+  }
+}
+
+.input-container {
+  @extend .input-container-without-hover;
+}
+
+.text-area {
+  @extend .input-container;
+  height: auto !important;
+  min-height: 96px;
+}
+
+.input-container::placeholder {
+  color: $zerf-black;
+}
+
+.input-container:focus-within {
+  border-color: $zerf-black;
+
+  &.input-error {
+    border-color: $red-error;
+  }
+
+  &.input-ok {
+    border-color: $ubuntu-primary;
+  }
+}
+
+.input {
+  @extend .full-width, .full-height;
+
+  background: none !important;
+}
+
+.area {
+  @extend .full-width;
+  display: flex;
+  overflow: visible;
+  box-sizing: border-box;
+  min-height: 100%;
+  resize: none;
+  background: none !important;
+}
+
+.input-autofill {
+  -webkit-box-shadow: 0 0 0 30px $mischka inset !important;
+}
+
+.input:-webkit-autofill:focus,
+.input:-webkit-autofill:active,
+.input:-webkit-autofill:hover {
+  @extend .input-autofill;
+}
+
+.input-container:hover {
+  input:-webkit-autofill {
+    @extend .input-autofill;
+  }
+}
+
+.input-content:hover {
+  input:-webkit-autofill {
+    @extend .input-autofill;
+  }
+}
+
+.input-container:focus-within {
+  .input:-webkit-autofill {
+    @extend .input-autofill;
+  }
+}
+
+.placeholder {
+  position: relative;
+  top: 15px;
+  overflow: hidden;
+  width: 100%;
+  min-height: 20px;
+  transition: all 100ms ease;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: rgba($woodsmoke, 0.5);
+
+  &.focused {
+    @extend .small-text;
+    top: 0px;
+    left: -1px;
+
+    &.area {
+      top: 0;
+    }
+  }
+
+  &.filled {
+    display: none;
+  }
+
+  @include sm {
+    width: 200px;
+  }
+}
+
+.input-container-border {
+  padding: 16px 17px;
+  border: 1px solid $gray;
+  border-radius: 6px;
+  &:focus-within {
+    border-color: $ubuntu-primary;
+    box-shadow: 0px 0px 5px rgba($input-shadow, 0.8);
+  }
+}

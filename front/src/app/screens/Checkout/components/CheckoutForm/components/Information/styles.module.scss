@@ -1,0 +1,33 @@
+@import 'imports';
+
+.container {
+	@extend .column, .start, .top;
+	background-color: $white;
+	border-radius: 8px;
+	width: 284px;
+	min-height: 300px;
+  gap: 24px;
+  
+  padding: 28px;
+}
+
+.logo {
+  height: 32px;
+  width: 104px;
+}
+
+.field-container {
+  @extend .column;
+  gap: 4px;
+}
+
+.label {
+  @extend .small-text-no-weight, .bold;
+  line-height: 18px;
+  color: $blue-chill;
+}
+
+.value {
+  @extend .regular-text;
+  color: $charade;
+}

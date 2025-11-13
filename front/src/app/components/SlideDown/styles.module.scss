@@ -1,0 +1,40 @@
+@import 'imports';
+
+$transition-animation: all $animation-duration ease-in-out;
+
+.container {
+  @extend .full-width;
+}
+
+.hidden-section {
+  max-height: 0px;
+}
+
+.title-container {
+  @extend .row, .space-between;
+}
+
+.content-title {
+  @extend .bold, .title-2-no-weight, .m-bottom-3;
+  color: $ubuntu-primary;
+}
+
+.icon {
+  @extend .clickeable;
+  transform: rotate(-180deg);
+  transition: $transition-animation;
+}
+
+.rotate-icon {
+  transform: rotate(0deg);
+}
+
+.inner-container {
+  transition: $transition-animation;
+  max-height: 1000px;
+  overflow: hidden;
+}
+
+.inner-container-hidden {
+  max-height: 0px;
+}

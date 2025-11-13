@@ -1,0 +1,18 @@
+@import "imports";
+
+.email-input {
+    @extend .full-width, .m-bottom-2;
+}
+
+.email-input-container-default {
+    @extend .m-bottom-10;
+}
+
+.email-input-container {
+    @extend .m-bottom-2;
+    border-color: $blue !important;
+}
+
+.icon {
+    cursor: pointer;
+}

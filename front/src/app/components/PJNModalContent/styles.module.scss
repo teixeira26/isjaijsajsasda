@@ -1,0 +1,20 @@
+@import 'imports';
+
+.content-container {
+  @extend .full-width, .column, .center, .space-around;
+  height: 300px;
+  position: relative;
+}
+
+.icon {
+  position: absolute;
+  top: -70px
+}
+
+.modal-text {
+  @extend .text-center, .m-top-17, .title, .p-left-14, .p-right-14;
+}
+
+.buttons-container {
+  @extend .full-width, .row, .space-evenly, .middle;
+}

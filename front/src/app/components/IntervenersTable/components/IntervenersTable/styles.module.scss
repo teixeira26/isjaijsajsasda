@@ -1,0 +1,6 @@
+@import 'imports';
+
+.pagination-container {
+  @extend .full-width, .row, .center, .middle;
+  height: 68px;
+}

@@ -1,0 +1,47 @@
+@import 'imports';
+
+@mixin space-between-components($space) {
+  > * {
+    &:nth-child(n) {
+      margin-bottom: $space;
+    }
+    &:nth-last-child(1) {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.form-container {
+  @include space-between-components(40px);
+  @extend .scrollbar;
+  padding: 38px 30px;
+  min-height: 40vh;
+  max-height: 70vh;
+  overflow-y: auto;
+  box-shadow: inset 0px 4px 15px rgba($black, 0.1);
+}
+
+.form-title {
+  @extend .large-title;
+}
+
+.container {
+  @include space-between-components(40px);
+  @extend .full-width;
+}
+
+.inputs-container {
+  @include space-between-components(14px);
+  @extend .full-width, .column, .start;
+}
+
+.add-fields-button {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+
+  > p {
+    @extend .m-right-1, .subtitle-no-weight, .bold;
+    color:  $blue-chill;
+  }
+}

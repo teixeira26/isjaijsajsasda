@@ -1,0 +1,40 @@
+@import "imports";
+
+$options-shadow: 4px 4px 11px rgba($santas-gray, 0.38);
+$border-radius: 6px;
+
+.value-and-img {
+  @extend .full-width, .row, .middle;
+
+  max-width: 100%;
+  margin-right: auto;
+}
+
+.last-icons {
+  @extend .row, .self-bottom;
+}
+
+.select-container {
+  @extend .row, .full-width, .full-height;
+
+  cursor: pointer;
+  position: relative;
+}
+
+.value {
+  @include max-lines(1);
+}
+
+.select-placeholder {
+  @extend .placeholder;
+  top: 0px;
+}
+
+.disabled {
+  opacity: 0.5;
+  cursor: default !important;
+}
+
+.error-text {
+  color: $red-error !important;
+}

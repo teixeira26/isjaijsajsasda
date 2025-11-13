@@ -1,0 +1,18 @@
+@import 'imports';
+
+.clickable {
+  cursor: pointer;
+}
+
+.selected {
+  animation: border-dissapear 2000ms $ease-in-out forwards;
+  animation-delay: 200ms;
+  border-radius: 12px;
+}
+
+@keyframes border-dissapear {
+  0% { outline: 1.5px solid rgba($blumine,0.25) }
+  33% { outline: 1.5px solid rgba($blumine,1) }
+  67% { outline: 1.5px solid rgba($blumine,0.5) }
+  100% {outline: 1.5px solid rgba($blumine,0) }
+}

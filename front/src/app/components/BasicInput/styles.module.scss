@@ -1,0 +1,60 @@
+@import "imports";
+
+$icon-size: 24px;
+
+.container {
+  @extend .full-width;
+  position: relative;
+  max-width: 100%;
+}
+
+.label {
+  position: absolute;
+  top: -9px;
+  left: 10px;
+  font-size: 15px;
+  background-color: $white;
+  color: $trout;
+  padding: 0 6px;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.input-container {
+  @extend .column, .start, .input-container-border, .m-top-0;
+}
+
+.input {
+  &::placeholder {
+    color: $gray;
+    opacity: 0.8;
+  }
+}
+
+.icon {
+  @extend .row, .middle;
+  cursor: pointer;
+  width: $icon-size;
+  height: $icon-size;
+}
+
+.icon-error path {
+  stroke: $red-error;
+}
+
+.label-error {
+  color: $red-error;
+}
+
+.input-error {
+  &::placeholder {
+    color: $red-error;
+  }
+}
+
+.container-error {
+  border-color: $red-error;
+  &:focus-within {
+    border-color: $red-error;
+  }
+}

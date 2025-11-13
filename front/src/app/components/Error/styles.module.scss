@@ -1,0 +1,35 @@
+@import 'imports';
+
+$small-error-size: 12px;
+
+.small-error-icon path {
+  transition: fill 0.25s ease-in;
+  fill: $red-error;
+}
+
+.error-container {
+  @extend .row, .start, .middle, .m-top-1, .p-left-2;
+  opacity: 0;
+  min-height: 24px;
+  transition: all 0.25s ease-in;
+
+  &.with-error {
+    opacity: 1;
+  }
+}
+
+.small-error-icon {
+  @extend .m-right-1;
+  min-width: $small-error-size;
+  height: $small-error-size;
+}
+
+.error-text {
+  @extend .large-text-no-weight, .regular;
+  color: $red-error;
+}
+
+.label-text {
+  @extend .large-text-no-weight, .regular;
+  color: $charade;
+}

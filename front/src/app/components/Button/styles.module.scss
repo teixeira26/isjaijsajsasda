@@ -1,0 +1,12 @@
+@import "imports";
+
+$icon-size: 21px;
+
+.icon {
+  margin-right: 14px;
+  height: $icon-size;
+  width: $icon-size;
+  path {
+    stroke: inherit;
+  }
+}

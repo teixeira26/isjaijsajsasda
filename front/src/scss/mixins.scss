@@ -1,0 +1,17 @@
+@mixin max-lines($max) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: $max;
+  -webkit-box-orient: vertical;
+}
+
+@mixin space-between-components($row-space, $colum-space) {
+  margin-bottom: calc($row-space * -1);
+  margin-right: calc($colum-space * -1);
+
+  > * {
+    margin-bottom: $row-space;
+    margin-right: $colum-space;
+  }
+}

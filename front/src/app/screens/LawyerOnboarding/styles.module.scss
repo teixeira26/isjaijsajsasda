@@ -1,0 +1,75 @@
+@import 'imports';
+
+.container {
+  @extend .full-height, .full-width, .row, .space-evenly, .middle;
+  position: relative;
+  background: url('../../assets/background.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  overflow: auto;
+}
+
+.login-container {
+  @extend .column, .center;
+  gap: 24px;
+  width: 584px;
+  height: fit-content;
+  padding: 48px 13px;
+  border-radius: $default-border-radius;
+  border-top: 8px solid $blue-chill;
+  box-shadow: 0px 20px 25px -5px rgba(0, 0, 0, 0.1), 0px 10px 10px -5px rgba(0, 0, 0, 0.04);
+  background: $white;
+
+  @include sm {
+    border-radius: 0;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    padding: 90px 30px;
+  }
+
+  @include xs {
+    padding: 50px 20px;
+  }
+}
+
+.logo {
+  height: 58px;
+  width: 202px;
+  position: absolute;
+  left: 50px;
+  top: 33px;
+  border-radius: 0px;
+
+
+  @include sm {
+    position: relative;
+    height: auto;
+    left: 0;
+    top: 0;
+    width: 78vw;
+  }
+}
+
+.picture-container {
+  margin-bottom: 0;
+}
+
+.form-container {
+  width: 504px;
+
+  @include sm {
+    width: 100%
+  }
+}
+
+.edit-button {
+  bottom: 19% !important;
+  left: 15% !important;
+}
+
+.submit-button {
+  @extend .primary-button, .m-top-9;
+
+  width: 100%;
+}

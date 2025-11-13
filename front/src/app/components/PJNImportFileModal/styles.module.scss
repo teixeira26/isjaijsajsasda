@@ -1,0 +1,56 @@
+@import 'imports';
+
+$header-height: 93px;
+$animation-size: 178px;
+
+.modal-container {
+  height: 409px;
+  width: 602px;
+  border: none;
+}
+
+.modal-header {
+  height: $header-height;
+  background-color: $blue-chill;
+  margin: 0;
+  
+  path {
+    fill: $white
+  }
+}
+
+.modal-header-error {
+  background-color: $modal-error;
+}
+
+.content-container {
+  height: 300px;
+}
+
+.icon-loading {
+  background: $aqua;
+  border: 8px solid $white;
+  border-radius: 50%;
+}
+
+.animation { 
+  height: $animation-size;
+  width: $animation-size;
+}
+
+.custom-button {
+  height: 36px;
+  width: 178px;
+}
+
+.import-button {
+  @extend .primary-button, .custom-button;
+}
+
+.cancel-button {
+  @extend .secondary-button, .custom-button;
+}
+
+.error-button {
+  @extend .custom-button;
+}

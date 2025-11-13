@@ -1,0 +1,48 @@
+/* src/Styles/LoadingDots.css */
+
+.loading-container {
+  font-size: 16px;
+  font-weight: 500;
+  font-family: sans-serif;
+  color: #555;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 15px;
+  background-color: #ffffff;
+  border-radius: 0 16px 16px 16px;
+  width: fit-content;
+  max-width: 70%;
+  margin-left: 15px;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 0px 5px 4px;
+}
+
+.dots {
+  display: inline-block;
+  width: 20px;
+  overflow: hidden;
+  vertical-align: bottom;
+  margin-left: 4px;
+}
+
+.dots::after {
+  content: '';
+  display: inline-block;
+  animation: dotsAnimation 1.2s steps(3, end) infinite;
+}
+
+@keyframes dotsAnimation {
+  0% {
+    content: '';
+  }
+  33% {
+    content: '.';
+  }
+  66% {
+    content: '..';
+  }
+  100% {
+    content: '...';
+  }
+}

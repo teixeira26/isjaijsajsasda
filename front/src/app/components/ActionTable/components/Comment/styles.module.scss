@@ -1,0 +1,76 @@
+@import 'imports';
+$icon-size: 20px;
+$picture-size: 50px;
+$border-radius: 8px;
+
+.container {
+  @extend .full-width,
+  .row,
+  .m-bottom-3;
+
+  background-color: $white;
+  border-radius: $border-radius;
+  border: 1px solid $ghost;
+  padding: 25px 20px;
+}
+
+.picture {
+  border-radius: 50%;
+  height: $picture-size;
+  width: $picture-size;
+}
+
+.content-container {
+  @extend .full-width,
+  .column,
+  .m-left-4;
+}
+
+.header {
+  @extend .row,
+  .middle,
+  .m-bottom-3;
+}
+
+.buttons-container {
+  @extend .m-top-4,
+  .self-end;
+}
+
+.username {
+  @extend .title,
+  .m-right-2;
+  color: $ubuntu-primary;
+}
+
+.date {
+  @extend .large-text-no-weight;
+  color: $gray
+}
+
+.icon {
+  @extend .m-left-4;
+
+  cursor: pointer;
+  height: $icon-size;
+  width: $icon-size;
+
+  &:hover {
+    fill: $black;
+  }
+}
+
+.comment-text-area {
+  @extend .full-width;
+
+  border: 1px solid $transparent;
+  line-height: 24px;
+  overflow: hidden;
+  padding: 15px;
+  resize: none;
+}
+
+.text-area-on-edit {
+  border-color: $gray;
+  border-radius: $border-radius;
+}

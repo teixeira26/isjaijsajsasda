@@ -1,0 +1,30 @@
+@import "imports";
+
+.container {
+  @extend .column, .full-width;
+  padding: 20px;
+}
+
+.comment-input {
+  @extend .m-top-0;
+  background-color: $white;
+  border-radius: 8px;
+  border-color: $ghost;
+}
+
+.input-container {
+  @extend .m-top-0;
+  border-color: $ghost;
+  &:focus-within {
+    border-color: $blumine;
+  }
+}
+
+.input {
+  @extend .m-top-0;
+}
+
+
+.button-label {
+  @extend .subtitle-no-weight, .bold;
+}

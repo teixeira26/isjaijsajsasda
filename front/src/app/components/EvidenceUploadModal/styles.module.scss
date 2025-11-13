@@ -1,0 +1,104 @@
+@import 'imports';
+
+$min-input-width: 346px;
+
+.modal-container {
+  max-width: none;
+  border: none;
+  overflow: visible;
+
+  width: 1050px;
+  border-top: 8px solid $blue-chill;
+}
+
+.modal-header {
+  @extend .row, .center, .m-bottom-4;
+  background-color: $white;
+}
+
+.stepper-container {
+  margin-bottom: 32px;
+}
+
+.modal-title {
+  @extend .text-uppercase, .large-title;
+  color: $blue-chill;
+}
+
+.line {
+  @extend .row, .center, .middle;
+}
+
+.body {
+  @extend .full-width;
+}
+
+.label {
+  @extend .large-title, .m-bottom-12;
+}
+
+.buttons-container {
+  @extend .full-width, .row, .end, .middle;
+  padding: 20px;
+}
+
+.small-input {
+  width: $min-input-width;
+  background-color: $white;
+}
+
+.select-container {
+  @extend .small-input;
+  height: 52px;
+}
+
+.general-data-container {
+  display: inline-flex;
+
+  > div {
+    &:first-child {
+      margin-right: 32px;
+    }
+  }
+}
+
+.testimony-data-container {
+  @extend .row, .wrap;
+  gap: 30px;
+}
+
+.witness-data-container {
+  @extend .row, .wrap;
+  column-gap: 30px;
+}
+
+.expert-data-container {
+  @extend .full-width;
+  display: grid;
+  column-gap: 32px;
+  row-gap: 14px;
+  grid-template-columns: $min-input-width minmax($min-input-width, 1fr);
+  grid-template-rows: auto;
+  grid-template-areas: 
+    'nameAndSurname email' 
+    'phonenumber .'
+    'freeField freeField';
+
+  .name-and-surname {
+    grid-area: nameAndSurname;
+  }
+  .email {
+    grid-area: email;
+  }
+  .contact-number {
+    grid-area: phonenumber;
+  }
+  .free-field {
+    grid-area: freeField;
+  }
+}
+
+.inner-container {
+  background-color: $white;
+  border-radius: 8px;
+}

@@ -1,0 +1,15 @@
+@import 'imports';
+
+.checkbox {
+  border-color: $blue-chill !important;
+  margin-bottom: 29px;
+  cursor: pointer;
+}
+
+.checkbox-selected {
+  background-color: $blue-chill;
+
+  &::after {
+    border-color: $white !important;
+  }
+}

@@ -1,0 +1,44 @@
+@import "imports";
+
+.options-container {
+  position: absolute;
+  z-index: 10;
+  content: "";
+  top: 40px;
+  left: 0;
+  width: 330px;
+  height: auto;
+  padding: 16px;
+  border-radius: 6px;
+  background-color: $white;
+  box-shadow: 4px 4px 22px rgba($black, 0.25);
+}
+
+.title {
+  @extend .row, .space-between, .m-bottom-2;
+  color: $ubuntu-black;
+  text-transform: uppercase;
+  cursor: default;
+}
+
+.icon {
+  cursor: pointer;
+}
+
+.options {
+  @extend .full-width;
+  padding: 15px;
+  background-color: rgba($athens-gray, 0.5);
+  border-radius: 7px 7px 0px 0px;
+  border-top: 5px solid $blue-chill;
+}
+
+.filter-button {
+  @extend .primary-button, .m-left-1, .m-right-1;
+  width: calc(100% - 10px);
+  height: 36px;
+}
+
+.badge-container {
+  @extend .m-bottom-3;
+}

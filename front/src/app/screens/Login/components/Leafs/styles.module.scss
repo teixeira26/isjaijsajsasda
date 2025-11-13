@@ -1,0 +1,28 @@
+@import "imports";
+
+.leaf {
+  position: absolute;
+  overflow: visible !important;
+  path {
+    stroke-width: 3;
+  }
+}
+
+.leaf1 {
+  @extend .leaf;
+  transform: rotate(4deg);
+  opacity: 0.6;
+  height: 90.58vh;
+  width: 51.92vw;
+  left: -1.27vw;
+  top: -24.82vh;
+}
+
+.leaf2 {
+  @extend .leaf;
+  transform: rotate(224deg);
+  bottom: -5.41vh;
+  left: 0.1vw;
+  width: 20.93vw;
+  height: 35.03vh;
+}

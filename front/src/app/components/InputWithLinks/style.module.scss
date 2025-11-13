@@ -1,0 +1,16 @@
+@import 'imports';
+
+.link-container {
+    > * {
+        @extend .m-bottom-2;
+    }
+    &:last-child {
+        @extend .m-bottom-0;
+    }
+}
+
+.link {
+    font-size: 14px;
+    text-decoration: underline;
+    color: $ubuntu-primary;
+}

@@ -1,0 +1,55 @@
+@import 'imports';
+
+$checkbox-size: 20px;
+$dot-size: $checkbox-size * 0.5;
+$border: 2px solid $oxford-blue;
+$position: 50%;
+
+.decoration {
+  position: relative;
+
+  &::after {
+    position: absolute;
+    content: '';
+  }
+}
+
+.all-selected-decoration {
+  @extend .decoration;
+
+  &::after {
+    top: 4px;
+    left: 2px;
+    transform: rotate(-45deg);
+    height: $checkbox-size * 0.2;
+    width: $checkbox-size * 0.5;
+    border-left: $border;
+    border-bottom: $border;
+  }
+}
+
+.some-selected-decoration {
+  @extend .decoration;
+
+  &::after {
+    top: $position;
+    left: $position;
+    transform: translate(-50%, -50%);
+    width: $checkbox-size * 0.5;
+    border-bottom: $border;
+  }
+}
+
+.dot-decoration {
+  @extend .decoration;
+
+  &::after {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: $dot-size;
+    height: $dot-size;
+    border-radius: 50%;
+    background-color: $ubuntu-black;
+  }
+}

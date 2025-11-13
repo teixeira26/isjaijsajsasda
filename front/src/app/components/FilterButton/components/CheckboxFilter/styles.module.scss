@@ -1,0 +1,9 @@
+@import 'imports';
+
+.group-container {
+  @include space-between-components(15px, 0px);
+}
+
+.checkbox-label {
+  margin-left: 12px;
+}

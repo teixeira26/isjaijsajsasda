@@ -1,0 +1,40 @@
+@import 'imports';
+
+.absolute-container {
+  position: absolute;
+  z-index: 15;
+}
+
+.inner-container-decoration {
+  position: relative;
+
+  &::after {
+    $decoration-size: 20px;
+
+    position: absolute;
+    content: '';
+    bottom: 0px;
+
+    width: $decoration-size;
+    height: $decoration-size;
+    border-bottom: inherit;
+    border-right: inherit;
+    background-color: inherit;
+
+    transform: rotate(45deg) translateY(77%);
+  }
+}
+
+.inner-container {
+  @extend .inner-container-decoration;
+  width: 250px;
+  padding: 10px 15px;
+  border: 1.5px solid $gray;
+  border-radius: 6px;
+  background-color: $white;
+}
+
+.message {
+  @extend .large-text-no-weight;
+  color: $ubuntu-black;
+}

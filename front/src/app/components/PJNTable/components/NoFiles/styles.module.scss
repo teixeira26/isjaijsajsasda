@@ -1,0 +1,6 @@
+@import 'imports';
+
+.connect-button {
+  @extend .secondary-button, .barlow-font-family;
+  width: 178px;
+}
